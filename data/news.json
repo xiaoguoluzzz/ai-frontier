@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T04:35:20.042Z",
-  "builtAt": "2026-11-30T04:35:20.042Z",
+  "updatedAt": "2026-12-01T12:24:58.886Z",
+  "builtAt": "2026-12-01T12:24:58.886Z",
   "stale": false,
   "sources": [
     "TechCrunch AI",
@@ -11,41 +11,39 @@
   "items": [
     {
       "id": "2",
-      "slug": "clay-helps-sales-teams-win-with-codex-and-chatgpt-2",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "summary": "GPT-5.5 相关动态：ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "category": "model-release",
-      "publishedAt": "2026-11-24",
-      "source": "OpenAI",
-      "sourceUrl": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "relatedModels": [
-        "gpt-5-5"
-      ],
+      "slug": "india-leads-soket-8217-s-27m-round-after-vcs-balke-2",
+      "title": "India leads Soket&#8217;s $27M round after VCs balked at its AI model ambitions",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "category": "industry",
+      "publishedAt": "2026-12-01",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "relatedModels": [],
       "content": [
         [
           "p",
-          "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
+          "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027."
         ],
         [
           "p",
-          "来源：OpenAI。点击「查看原文」阅读完整报道。"
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
       "id": "3",
-      "slug": "from-smart-contact-lenses-to-smart-bandages-tech-i-3",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "slug": "ai-rollup-startup-aries-global-lands-500m-in-non-d-3",
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
       "category": "industry",
-      "publishedAt": "2026-11-29",
+      "publishedAt": "2026-12-01",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+          "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
         ],
         [
           "p",
@@ -55,39 +53,39 @@
     },
     {
       "id": "4",
-      "slug": "whatever-you-do-with-ai-don-t-use-it-to-secretly-r-4",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "slug": "valve-cancels-indie-game-showcase-amid-a-deluge-of-4",
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review",
       "category": "industry",
-      "publishedAt": "2026-11-29",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "publishedAt": "2026-12-01",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+          "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review"
         ],
         [
           "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
       "id": "5",
-      "slug": "rocket-an-indian-rival-to-lovable-and-replit-is-sh-5",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "slug": "openai-echoes-anthropic-8217-s-call-to-pace-ai-min-5",
+      "title": "OpenAI echoes Anthropic&#8217;s call to pace AI, minus the details",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
       "category": "industry",
-      "publishedAt": "2026-11-29",
+      "publishedAt": "2026-11-30",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round."
+          "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
         ],
         [
           "p",
@@ -97,39 +95,39 @@
     },
     {
       "id": "6",
-      "slug": "jensen-huang-scheduled-to-testify-before-congress--6",
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On",
+      "slug": "openai-8217-s-latest-model-cracked-a-historical-my-6",
+      "title": "OpenAI&#8217;s latest model cracked a historical mystery. That&#8217;s a warning for the future.",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
       "category": "industry",
-      "publishedAt": "2026-11-29",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "publishedAt": "2026-11-30",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On"
+          "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
         ],
         [
           "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
       "id": "7",
-      "slug": "anthropic-denies-that-claude-is-trained-to-sabotag-7",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "category": "model-release",
-      "publishedAt": "2026-11-28",
+      "slug": "new-ai-driven-chemistry-discovery-points-the-way-t-7",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "category": "breakthrough",
+      "publishedAt": "2026-11-30",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+          "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
         ],
         [
           "p",
@@ -139,60 +137,60 @@
     },
     {
       "id": "8",
-      "slug": "openai-s-new-countersuit-accuses-apple-of-unlawful-8",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "category": "industry",
-      "publishedAt": "2026-11-28",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "slug": "how-agents-are-reshaping-software-engineering-8",
+      "title": "How agents are reshaping software engineering",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp\">Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday sof",
+      "category": "breakthrough",
+      "publishedAt": "2026-11-30",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp\">Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday sof"
         ],
         [
           "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
       "id": "9",
-      "slug": "samsung-is-testing-a-feature-that-changes-the-angl-9",
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing ",
-      "category": "industry",
-      "publishedAt": "2026-11-28",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "slug": "we-re-rolling-out-a-new-model-training-control-for-9",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\">Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, a",
+      "category": "model-release",
+      "publishedAt": "2026-11-30",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing "
+          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\">Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, a"
         ],
         [
           "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
       "id": "10",
-      "slug": "android-s-diy-widgets-are-a-bit-of-vibe-coding-fun-10",
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen ",
+      "slug": "anthropic-says-its-ai-hasn-t-broken-current-encryp-10",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographer",
       "category": "industry",
-      "publishedAt": "2026-11-27",
+      "publishedAt": "2026-11-30",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen "
+          "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographer"
         ],
         [
           "p",
@@ -202,18 +200,18 @@
     },
     {
       "id": "11",
-      "slug": "42-state-ags-are-trying-to-stop-character-ai-from--11",
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of ",
+      "slug": "the-college-board-says-sat-test-taker-data-was-bre-11",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College B",
       "category": "industry",
-      "publishedAt": "2026-11-26",
+      "publishedAt": "2026-11-30",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of "
+          "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College B"
         ],
         [
           "p",
@@ -223,18 +221,18 @@
     },
     {
       "id": "12",
-      "slug": "google-s-patent-for-custom-ai-video-feeds-paints-a-12",
-      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "summary": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rej",
+      "slug": "openai-countersues-apple-for-allegedly-stealing-tr-12",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, th",
       "category": "industry",
-      "publishedAt": "2026-11-25",
+      "publishedAt": "2026-11-30",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rej"
+          "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, th"
         ],
         [
           "p",
@@ -244,18 +242,39 @@
     },
     {
       "id": "13",
-      "slug": "agentic-system-personalizes-physical-controls-to-h-13",
-      "title": "Agentic system personalizes physical controls to help users “DJ their art”",
-      "summary": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
-      "category": "breakthrough",
-      "publishedAt": "2026-11-24",
-      "source": "MIT News AI",
-      "sourceUrl": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
+      "slug": "apple-s-improving-siri-ai-responses-through-licens-13",
+      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the ",
+      "category": "industry",
+      "publishedAt": "2026-11-30",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way."
+          "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the "
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "slug": "at-mit-dar-o-gil-sm-00-phd-03-says-we-are-in-the-m-14",
+      "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+      "summary": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
+      "category": "breakthrough",
+      "publishedAt": "2026-11-30",
+      "source": "MIT News AI",
+      "sourceUrl": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education."
         ],
         [
           "p",
@@ -264,40 +283,19 @@
       ]
     },
     {
-      "id": "14",
-      "slug": "a-more-tailored-google-search-that-s-uniquely-your-14",
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp\">Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to ",
-      "category": "breakthrough",
-      "publishedAt": "2026-11-23",
-      "source": "Google AI Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp\">Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to "
-        ],
-        [
-          "p",
-          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
       "id": "15",
-      "slug": "many-languages-one-common-neural-code-15",
-      "title": "Many languages, one common neural code",
-      "summary": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
-      "category": "breakthrough",
-      "publishedAt": "2026-11-23",
+      "slug": "a-new-model-helps-ai-and-humans-team-up-effectivel-15",
+      "title": "A new model helps AI and humans team up effectively",
+      "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+      "category": "model-release",
+      "publishedAt": "2026-11-30",
       "source": "MIT News AI",
-      "sourceUrl": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
+      "sourceUrl": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way."
+          "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration."
         ],
         [
           "p",
