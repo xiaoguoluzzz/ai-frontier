@@ -1,7 +1,7 @@
 {
   "updatedAt": "2026-12-01T12:24:59.185Z",
-  "builtAt": "2026-12-01T12:24:59.185Z",
-  "stale": false,
+  "builtAt": "2026-12-02T18:38:13.944Z",
+  "stale": true,
   "sources": [
     "arXiv cs.AI",
     "arXiv cs.LG",
