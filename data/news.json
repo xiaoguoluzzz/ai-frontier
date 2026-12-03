@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T18:38:11.320Z",
-  "builtAt": "2026-12-02T18:38:11.320Z",
+  "updatedAt": "2026-12-03T22:22:14.196Z",
+  "builtAt": "2026-12-03T22:22:14.196Z",
   "stale": false,
   "sources": [
     "TechCrunch AI",
@@ -11,43 +11,39 @@
   "items": [
     {
       "id": "2",
-      "slug": "bringing-dots-to-more-people-in-chatgpt-2",
-      "title": "Bringing dots to more people in ChatGPT",
-      "summary": "GPT-5.5 相关动态：Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "category": "model-release",
-      "publishedAt": "2026-12-02",
-      "source": "OpenAI",
-      "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "relatedModels": [
-        "gpt-5-5"
-      ],
+      "slug": "the-most-important-indicator-in-ai-hasn-8217-t-tur-2",
+      "title": "The most important indicator in AI hasn&#8217;t turned red yet",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "category": "industry",
+      "publishedAt": "2026-12-03",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "relatedModels": [],
       "content": [
         [
           "p",
-          "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+          "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
         ],
         [
           "p",
-          "来源：OpenAI。点击「查看原文」阅读完整报道。"
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
       "id": "3",
-      "slug": "openai-rolls-out-dots-agent-to-chatgpt-plus-3",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "summary": "GPT-5.5 相关动态：OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
-      "category": "model-release",
-      "publishedAt": "2026-12-02",
+      "slug": "nvidia-ceo-jensen-huang-blamed-supply-chain-leakag-3",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "category": "industry",
+      "publishedAt": "2026-12-03",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "relatedModels": [
-        "gpt-5-5"
-      ],
+      "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "relatedModels": [],
       "content": [
         [
           "p",
-          "OpenAI is also updating ChatGPT mobile app's design with a tab for dots"
+          "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
         ],
         [
           "p",
@@ -57,18 +53,18 @@
     },
     {
       "id": "4",
-      "slug": "ai-software-factories-still-need-human-help-says-s-4",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "slug": "8216-the-board-did-not-ask-me-to-leave-jensen-huan-4",
+      "title": "&#8216;The board did not ask me to leave,’ Jensen Huang says",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
       "category": "industry",
-      "publishedAt": "2026-12-02",
+      "publishedAt": "2026-12-03",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "sourceUrl": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
+          "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
         ],
         [
           "p",
@@ -78,18 +74,18 @@
     },
     {
       "id": "5",
-      "slug": "nvidia-ceo-jensen-huang-s-hearing-in-a-word-yikes-5",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "slug": "huang-explains-why-nvidia-banned-megaspeed-in-june-5",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
       "category": "industry",
-      "publishedAt": "2026-12-02",
+      "publishedAt": "2026-12-03",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "sourceUrl": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
+          "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers."
         ],
         [
           "p",
@@ -99,18 +95,18 @@
     },
     {
       "id": "6",
-      "slug": "instagram-cracks-down-on-undisclosed-realistic-ai--6",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "slug": "aikido-quadruples-its-valuation-to-4b-becoming-eur-6",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe&#8217;s most valuable cybersecurity startup",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
       "category": "industry",
-      "publishedAt": "2026-12-02",
+      "publishedAt": "2026-12-03",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "sourceUrl": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
+          "Aikido's revenue has grown 400% in 10 months to about $100 million."
         ],
         [
           "p",
@@ -120,39 +116,39 @@
     },
     {
       "id": "7",
-      "slug": "aws-is-making-anthropic-claude-available-on-premis-7",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-      "category": "model-release",
-      "publishedAt": "2026-12-02",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "slug": "the-latest-ai-news-we-announced-in-november-2026-7",
+      "title": "The latest AI news we announced in November 2026",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from November 2026",
+      "category": "breakthrough",
+      "publishedAt": "2026-12-03",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time."
+          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from November 2026"
         ],
         [
           "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
       "id": "8",
-      "slug": "instagram-bans-unlabeled-realistic-ai-content-from-8",
-      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photoreali",
+      "slug": "openai-slapped-with-a-human-rights-complaint-over--8",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that Op",
       "category": "industry",
-      "publishedAt": "2026-12-02",
+      "publishedAt": "2026-12-03",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photoreali"
+          "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that Op"
         ],
         [
           "p",
@@ -162,18 +158,18 @@
     },
     {
       "id": "9",
-      "slug": "openai-just-dropped-the-cost-of-dots-by-80-a-month-9",
-      "title": "OpenAI just dropped the cost of Dots by $80 a month",
-      "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per",
+      "slug": "google-has-a-new-game-making-tool-for-co-creation--9",
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publi",
       "category": "industry",
-      "publishedAt": "2026-12-02",
+      "publishedAt": "2026-12-03",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "sourceUrl": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per"
+          "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publi"
         ],
         [
           "p",
@@ -183,18 +179,18 @@
     },
     {
       "id": "10",
-      "slug": "google-makes-it-easier-to-find-your-favorite-websi-10",
-      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-      "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see",
+      "slug": "my-ai-shopping-agent-failed-me-on-black-friday-10",
+      "title": "My AI shopping agent failed me on Black Friday",
+      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go ",
       "category": "industry",
-      "publishedAt": "2026-12-02",
+      "publishedAt": "2026-12-03",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "sourceUrl": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see"
+          "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go "
         ],
         [
           "p",
@@ -204,18 +200,18 @@
     },
     {
       "id": "11",
-      "slug": "will-congress-hunt-jensen-huang-for-sport-11",
-      "title": "Will Congress hunt Jensen Huang for sport?",
-      "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned sin",
+      "slug": "linkedin-still-has-a-ton-of-ai-posts-11",
+      "title": "LinkedIn still has a ton of AI posts",
+      "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy ",
       "category": "industry",
-      "publishedAt": "2026-12-02",
+      "publishedAt": "2026-12-03",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned sin"
+          "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy "
         ],
         [
           "p",
@@ -225,18 +221,18 @@
     },
     {
       "id": "12",
-      "slug": "google-will-allow-you-to-opt-out-of-ai-training-wi-12",
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, whic",
+      "slug": "amazon-bans-ai-toys-that-taught-kids-about-bondage-12",
+      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactiv",
       "category": "industry",
-      "publishedAt": "2026-12-01",
+      "publishedAt": "2026-12-03",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "sourceUrl": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, whic"
+          "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactiv"
         ],
         [
           "p",
@@ -246,85 +242,22 @@
     },
     {
       "id": "13",
-      "slug": "children-ai-and-chatbots-13",
-      "title": "Children, AI, and chatbots",
-      "summary": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
+      "slug": "could-ai-be-used-to-predict-pregnancy-complication-13",
+      "title": "Could AI be used to predict pregnancy complications?",
+      "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
       "category": "breakthrough",
-      "publishedAt": "2026-12-01",
+      "publishedAt": "2026-12-03",
       "source": "MIT News AI",
-      "sourceUrl": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "sourceUrl": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors."
+          "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes."
         ],
         [
           "p",
           "来源：MIT News AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "14",
-      "slug": "a-new-form-of-memory-helps-robots-learn-complex-sk-14",
-      "title": "A new form of memory helps robots learn complex skills",
-      "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
-      "category": "breakthrough",
-      "publishedAt": "2026-12-01",
-      "source": "MIT News AI",
-      "sourceUrl": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful."
-        ],
-        [
-          "p",
-          "来源：MIT News AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "15",
-      "slug": "how-agents-are-reshaping-software-engineering-15",
-      "title": "How agents are reshaping software engineering",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp\">Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday sof",
-      "category": "breakthrough",
-      "publishedAt": "2026-11-30",
-      "source": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp\">Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday sof"
-        ],
-        [
-          "p",
-          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "16",
-      "slug": "we-re-rolling-out-a-new-model-training-control-for-16",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\">Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, a",
-      "category": "model-release",
-      "publishedAt": "2026-11-30",
-      "source": "Google AI Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\">Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, a"
-        ],
-        [
-          "p",
-          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
         ]
       ]
     }
