@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T22:22:14.337Z",
-  "builtAt": "2026-12-03T22:22:14.337Z",
+  "updatedAt": "2026-12-04T11:42:51.613Z",
+  "builtAt": "2026-12-04T11:42:51.613Z",
   "stale": false,
   "boards": [
     {
@@ -10,7 +10,7 @@
       "source": "Artificial Analysis 智能指数",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "智能指数",
-      "updatedAt": "2026-12-03T22:22:14.337Z",
+      "updatedAt": "2026-12-04T11:42:51.613Z",
       "stale": false,
       "entries": [
         {
@@ -86,7 +86,7 @@
       "source": "Artificial Analysis 智能指数（近似）",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "智能指数",
-      "updatedAt": "2026-12-03T22:22:14.337Z",
+      "updatedAt": "2026-12-04T11:42:51.613Z",
       "stale": false,
       "entries": [
         {
@@ -163,7 +163,7 @@
       "source": "Artificial Analysis（FrontierCode）",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "FrontierCode",
-      "updatedAt": "2026-12-03T22:22:14.337Z",
+      "updatedAt": "2026-12-04T11:42:51.613Z",
       "stale": false,
       "entries": [
         {
@@ -239,24 +239,16 @@
       "source": "Artificial Analysis（GPQA）",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "GPQA",
-      "updatedAt": "2026-12-03T22:22:14.337Z",
+      "updatedAt": "2026-12-04T11:42:51.613Z",
       "stale": false,
       "entries": [
         {
           "rank": 1,
-          "model": "Qwen3.8 27B (xhigh)",
-          "company": "Alibaba",
-          "score": 0.905050505050505,
-          "displayScore": "90.5%",
-          "barPct": 100
-        },
-        {
-          "rank": 2,
           "model": "K2 Horizon 375B A23B",
           "company": "Institute of Foundation Models",
           "score": 0.872727272727273,
           "displayScore": "87.3%",
-          "barPct": 96
+          "barPct": 100
         }
       ]
     }
