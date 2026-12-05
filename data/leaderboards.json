@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T11:42:51.613Z",
-  "builtAt": "2026-12-04T11:42:51.613Z",
+  "updatedAt": "2026-12-05T04:47:32.818Z",
+  "builtAt": "2026-12-05T04:47:32.818Z",
   "stale": false,
   "boards": [
     {
@@ -10,7 +10,7 @@
       "source": "Artificial Analysis 智能指数",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "智能指数",
-      "updatedAt": "2026-12-04T11:42:51.613Z",
+      "updatedAt": "2026-12-05T04:47:32.818Z",
       "stale": false,
       "entries": [
         {
@@ -86,7 +86,7 @@
       "source": "Artificial Analysis 智能指数（近似）",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "智能指数",
-      "updatedAt": "2026-12-04T11:42:51.613Z",
+      "updatedAt": "2026-12-05T04:47:32.818Z",
       "stale": false,
       "entries": [
         {
@@ -163,7 +163,7 @@
       "source": "Artificial Analysis（FrontierCode）",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "FrontierCode",
-      "updatedAt": "2026-12-04T11:42:51.613Z",
+      "updatedAt": "2026-12-05T04:47:32.818Z",
       "stale": false,
       "entries": [
         {
@@ -208,14 +208,6 @@
         },
         {
           "rank": 6,
-          "model": "MiMo-V2.6-Pro",
-          "company": "Xiaomi",
-          "score": 0.454153333333333,
-          "displayScore": "45.4%",
-          "barPct": 81
-        },
-        {
-          "rank": 7,
           "model": "Muse Wonder Full (max)",
           "company": "Meta",
           "score": 0.448865666666667,
@@ -223,12 +215,20 @@
           "barPct": 80
         },
         {
-          "rank": 8,
+          "rank": 7,
           "model": "DeepSeek V4.1 Flash 1017 (max)",
           "company": "DeepSeek",
           "score": 0.436605666666667,
           "displayScore": "43.7%",
           "barPct": 78
+        },
+        {
+          "rank": 8,
+          "model": "GPT-6 Luna (max)",
+          "company": "OpenAI",
+          "score": 0.419269666666667,
+          "displayScore": "41.9%",
+          "barPct": 75
         }
       ]
     },
@@ -239,7 +239,7 @@
       "source": "Artificial Analysis（GPQA）",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "GPQA",
-      "updatedAt": "2026-12-04T11:42:51.613Z",
+      "updatedAt": "2026-12-05T04:47:32.818Z",
       "stale": false,
       "entries": [
         {

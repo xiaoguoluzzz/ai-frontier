@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T11:42:51.613Z",
-  "builtAt": "2026-12-04T11:42:51.613Z",
+  "updatedAt": "2026-12-05T04:47:32.818Z",
+  "builtAt": "2026-12-05T04:47:32.818Z",
   "stale": false,
   "sources": [
     "arXiv cs.AI",
@@ -95,50 +95,6 @@
       "date": "2026-12-04",
       "summary": "arXiv:2612.04571v1 Announce Type: new Abstract: An LLM agent can report success even when a database update, shell command, or online purchase falls short of the user's request. We introduce TURF (Trajectory Uncertainty via Risk Fusion), a ",
       "category": "模型架构"
-    },
-    {
-      "id": "p9",
-      "slug": "diversity-aware-policy-optimization-for-large-lang-9",
-      "title": "Diversity-Aware Policy Optimization for Large Language Model Reasoning",
-      "authors": "Jian Yao, Ran Cheng, Xing-Yu Wu",
-      "venue": "2025-05-29 · Neural Information Processing Systems",
-      "link": "https://www.semanticscholar.org/paper/4a0be5039b2d462fedafec282ac19dce5746dad8",
-      "date": "2025-05-29",
-      "summary": "The reasoning capabilities of large language models (LLMs) have advanced rapidly, particularly following the release of DeepSeek R1, which has inspired a surge of research into data quality and reinforcement learning (RL) algorithms. Despit",
-      "category": "数学推理"
-    },
-    {
-      "id": "p10",
-      "slug": "token-level-uncertainty-estimation-for-large-langu-10",
-      "title": "Token-Level Uncertainty Estimation for Large Language Model Reasoning",
-      "authors": "Tun-Yu Zhang, Hai-Zhou Shi, Yibin Wang",
-      "venue": "2025-05-16 · International Conference on Learning Representations",
-      "link": "https://www.semanticscholar.org/paper/3b6663e63e2a7fe6ce3d7492d5639581308c2d1c",
-      "date": "2025-05-16",
-      "summary": "While Large Language Models (LLMs) have demonstrated impressive capabilities, their output quality remains inconsistent across various application scenarios, making it difficult to identify trustworthy responses, especially in complex tasks",
-      "category": "数学推理"
-    },
-    {
-      "id": "p11",
-      "slug": "accelerating-large-language-model-reasoning-via-sp-11",
-      "title": "Accelerating Large Language Model Reasoning via Speculative Search",
-      "authors": "Zhi-Hai Wang, Jie Wang, Jin Pan",
-      "venue": "2025-05-03 · International Conference on Machine Learning",
-      "link": "https://www.semanticscholar.org/paper/1d61effb3fec9f39b47f3ffa51ccd99ba783f195",
-      "date": "2025-05-03",
-      "summary": "Tree-search-based reasoning methods have significantly enhanced the reasoning capability of large language models (LLMs) by facilitating the exploration of multiple intermediate reasoning steps, i.e., thoughts. However, these methods suffer",
-      "category": "数学推理"
-    },
-    {
-      "id": "p12",
-      "slug": "paths-over-graph-knowledge-graph-empowered-large-l-12",
-      "title": "Paths-over-Graph: Knowledge Graph Empowered Large Language Model Reasoning",
-      "authors": "Xingyu Tan, Xiao-Yang Wang, Qing Liu",
-      "venue": "2024-10-18 · The Web Conference",
-      "link": "https://www.semanticscholar.org/paper/b925fddf61b19f4f5351f8dfb681d987abaf41ed",
-      "date": "2024-10-18",
-      "summary": "Large Language Models (LLMs) have achieved impressive results in various tasks but struggle with hallucination problems and lack of relevant knowledge, especially in deep complex reasoning and knowledge-intensive tasks. Knowledge Graphs (KG",
-      "category": "数学推理"
     }
   ]
 }
