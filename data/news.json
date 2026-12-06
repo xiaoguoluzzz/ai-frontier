@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T04:47:32.136Z",
-  "builtAt": "2026-12-05T04:47:32.136Z",
+  "updatedAt": "2026-12-06T04:21:49.881Z",
+  "builtAt": "2026-12-06T04:21:49.881Z",
   "stale": false,
   "sources": [
     "TechCrunch AI",
@@ -11,7 +11,70 @@
   "items": [
     {
       "id": "2",
-      "slug": "in-new-sec-filing-nvidia-faults-its-own-bosses-as--2",
+      "slug": "openai-and-anthropic-say-newfound-cryptography-vul-2",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "category": "industry",
+      "publishedAt": "2026-12-05",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "3",
+      "slug": "youtube-says-it-s-cutting-off-fully-ai-tracks-from-3",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "category": "industry",
+      "publishedAt": "2026-12-05",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "YouTube stopped short of removing or fully demonetizing AI-generated music."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "4",
+      "slug": "jensen-huang-does-not-recall-4",
+      "title": "Jensen Huang does not recall",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "category": "industry",
+      "publishedAt": "2026-12-05",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "5",
+      "slug": "in-new-sec-filing-nvidia-faults-its-own-bosses-as--5",
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
       "category": "industry",
@@ -31,8 +94,8 @@
       ]
     },
     {
-      "id": "3",
-      "slug": "openai-8217-s-annualized-revenue-reportedly-hovers-3",
+      "id": "6",
+      "slug": "openai-8217-s-annualized-revenue-reportedly-hovers-6",
       "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
       "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
       "category": "industry",
@@ -52,71 +115,71 @@
       ]
     },
     {
-      "id": "4",
-      "slug": "tsmc-adds-100b-to-arizona-factory-because-everyone-4",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "category": "industry",
-      "publishedAt": "2026-12-04",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "5",
-      "slug": "openai-is-restricting-its-independent-evaluators-a-5",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "category": "breakthrough",
-      "publishedAt": "2026-12-04",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "6",
-      "slug": "jensen-huang-8217-s-testimony-has-made-nvidia-8217-6",
-      "title": "Jensen Huang&#8217;s testimony has made Nvidia&#8217;s mess a lot bigger",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "category": "industry",
-      "publishedAt": "2026-12-04",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
       "id": "7",
-      "slug": "trump-is-flip-flopping-on-jensen-huang-or-is-he-7",
+      "slug": "brooklyn-art-space-faces-backlash-after-hosting-pa-7",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against ",
+      "category": "industry",
+      "publishedAt": "2026-12-05",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against "
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "8",
+      "slug": "openai-and-anthropic-found-weaknesses-in-internet--8",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The comp",
+      "category": "industry",
+      "publishedAt": "2026-12-05",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The comp"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "9",
+      "slug": "how-to-train-your-robot-with-odyssey-ceo-oliver-ca-9",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical d",
+      "category": "industry",
+      "publishedAt": "2026-12-05",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical d"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "slug": "trump-is-flip-flopping-on-jensen-huang-or-is-he-10",
       "title": "Trump is flip-flopping on Jensen Huang — or is he?",
       "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there h",
       "category": "industry",
@@ -136,8 +199,8 @@
       ]
     },
     {
-      "id": "8",
-      "slug": "doordash-systems-were-hacked-using-automated-ai-to-8",
+      "id": "11",
+      "slug": "doordash-systems-were-hacked-using-automated-ai-to-11",
       "title": "DoorDash systems were hacked using ‘automated AI tools’",
       "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI t",
       "category": "industry",
@@ -157,29 +220,8 @@
       ]
     },
     {
-      "id": "9",
-      "slug": "ai-video-can-now-reframe-reality-making-it-harder--9",
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can",
-      "category": "industry",
-      "publishedAt": "2026-12-04",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "10",
-      "slug": "the-latest-ai-news-we-announced-in-november-2026-10",
+      "id": "12",
+      "slug": "the-latest-ai-news-we-announced-in-november-2026-12",
       "title": "The latest AI news we announced in November 2026",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from November 2026",
       "category": "breakthrough",
@@ -195,48 +237,6 @@
         [
           "p",
           "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "11",
-      "slug": "silicon-valley-is-this-your-king-11",
-      "title": "Silicon Valley, is this your king?",
-      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals",
-      "category": "industry",
-      "publishedAt": "2026-12-03",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "12",
-      "slug": "rumors-of-the-encryption-ai-apocalypse-keep-coming-12",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as s",
-      "category": "industry",
-      "publishedAt": "2026-12-03",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as s"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
