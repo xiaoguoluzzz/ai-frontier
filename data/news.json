@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T04:21:49.881Z",
-  "builtAt": "2026-12-06T04:21:49.881Z",
+  "updatedAt": "2026-12-07T04:44:07.742Z",
+  "builtAt": "2026-12-07T04:44:07.742Z",
   "stale": false,
   "sources": [
     "TechCrunch AI",
@@ -11,7 +11,133 @@
   "items": [
     {
       "id": "2",
-      "slug": "openai-and-anthropic-say-newfound-cryptography-vul-2",
+      "slug": "vibe-coding-startup-anything-shuts-down-its-ai-app-2",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "category": "industry",
+      "publishedAt": "2026-12-06",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Anything is recommending that its app-building customers migrate to rival Replit."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "3",
+      "slug": "snl-lampoons-the-bipartisan-whoopass-of-jensen-hua-3",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "summary": "This was probably inevitable.",
+      "category": "industry",
+      "publishedAt": "2026-12-06",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "This was probably inevitable."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "4",
+      "slug": "attorney-general-todd-blanche-doesn-8217-t-think-n-4",
+      "title": "Attorney General Todd Blanche doesn&#8217;t think Nvidia committed any crimes",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "category": "industry",
+      "publishedAt": "2026-12-06",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "5",
+      "slug": "pangram-ceo-says-we-should-not-pretend-its-ai-dete-5",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "category": "industry",
+      "publishedAt": "2026-12-06",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "6",
+      "slug": "apple-could-build-an-app-store-for-ai-agents-6",
+      "title": "Apple could build an App Store for AI agents",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But th",
+      "category": "industry",
+      "publishedAt": "2026-12-06",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But th"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "7",
+      "slug": "youtube-is-demonetizing-ai-music-7",
+      "title": "YouTube is demonetizing AI music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launchin",
+      "category": "industry",
+      "publishedAt": "2026-12-06",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launchin"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "8",
+      "slug": "openai-and-anthropic-say-newfound-cryptography-vul-8",
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
       "category": "industry",
@@ -31,92 +157,8 @@
       ]
     },
     {
-      "id": "3",
-      "slug": "youtube-says-it-s-cutting-off-fully-ai-tracks-from-3",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "category": "industry",
-      "publishedAt": "2026-12-05",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "YouTube stopped short of removing or fully demonetizing AI-generated music."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "4",
-      "slug": "jensen-huang-does-not-recall-4",
-      "title": "Jensen Huang does not recall",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "category": "industry",
-      "publishedAt": "2026-12-05",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "5",
-      "slug": "in-new-sec-filing-nvidia-faults-its-own-bosses-as--5",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "category": "industry",
-      "publishedAt": "2026-12-05",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "6",
-      "slug": "openai-8217-s-annualized-revenue-reportedly-hovers-6",
-      "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "category": "industry",
-      "publishedAt": "2026-12-05",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "7",
-      "slug": "brooklyn-art-space-faces-backlash-after-hosting-pa-7",
+      "id": "9",
+      "slug": "brooklyn-art-space-faces-backlash-after-hosting-pa-9",
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
       "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against ",
       "category": "industry",
@@ -136,8 +178,8 @@
       ]
     },
     {
-      "id": "8",
-      "slug": "openai-and-anthropic-found-weaknesses-in-internet--8",
+      "id": "10",
+      "slug": "openai-and-anthropic-found-weaknesses-in-internet--10",
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
       "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The comp",
       "category": "industry",
@@ -157,8 +199,8 @@
       ]
     },
     {
-      "id": "9",
-      "slug": "how-to-train-your-robot-with-odyssey-ceo-oliver-ca-9",
+      "id": "11",
+      "slug": "how-to-train-your-robot-with-odyssey-ceo-oliver-ca-11",
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
       "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical d",
       "category": "industry",
@@ -170,48 +212,6 @@
         [
           "p",
           "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical d"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "10",
-      "slug": "trump-is-flip-flopping-on-jensen-huang-or-is-he-10",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there h",
-      "category": "industry",
-      "publishedAt": "2026-12-04",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there h"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "11",
-      "slug": "doordash-systems-were-hacked-using-automated-ai-to-11",
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI t",
-      "category": "industry",
-      "publishedAt": "2026-12-04",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI t"
         ],
         [
           "p",
