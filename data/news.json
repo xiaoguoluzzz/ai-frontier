@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T04:44:07.742Z",
-  "builtAt": "2026-12-07T04:44:07.742Z",
+  "updatedAt": "2026-12-08T08:42:37.688Z",
+  "builtAt": "2026-12-08T08:42:37.688Z",
   "stale": false,
   "sources": [
     "TechCrunch AI",
@@ -11,18 +11,20 @@
   "items": [
     {
       "id": "2",
-      "slug": "vibe-coding-startup-anything-shuts-down-its-ai-app-2",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "category": "industry",
-      "publishedAt": "2026-12-06",
+      "slug": "openai-seeks-to-dismiss-school-shooting-lawsuits-a-2",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "summary": "GPT-5.5 相关动态：OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "category": "model-release",
+      "publishedAt": "2026-12-07",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "relatedModels": [],
+      "sourceUrl": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "relatedModels": [
+        "gpt-5-5"
+      ],
       "content": [
         [
           "p",
-          "Anything is recommending that its app-building customers migrate to rival Replit."
+          "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
         ],
         [
           "p",
@@ -32,18 +34,18 @@
     },
     {
       "id": "3",
-      "slug": "snl-lampoons-the-bipartisan-whoopass-of-jensen-hua-3",
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "summary": "This was probably inevitable.",
+      "slug": "instinct-and-doordash-team-up-for-agent-led-delive-3",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
       "category": "industry",
-      "publishedAt": "2026-12-06",
+      "publishedAt": "2026-12-07",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "sourceUrl": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "This was probably inevitable."
+          "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
         ],
         [
           "p",
@@ -53,18 +55,18 @@
     },
     {
       "id": "4",
-      "slug": "attorney-general-todd-blanche-doesn-8217-t-think-n-4",
-      "title": "Attorney General Todd Blanche doesn&#8217;t think Nvidia committed any crimes",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "slug": "nvidia-8217-s-secret-deal-with-beijing-regulators--4",
+      "title": "Nvidia&#8217;s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
       "category": "industry",
-      "publishedAt": "2026-12-06",
+      "publishedAt": "2026-12-07",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "sourceUrl": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+          "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
         ],
         [
           "p",
@@ -74,18 +76,18 @@
     },
     {
       "id": "5",
-      "slug": "pangram-ceo-says-we-should-not-pretend-its-ai-dete-5",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "slug": "suno-wants-to-redefine-what-counts-as-ai-generated-5",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
       "category": "industry",
-      "publishedAt": "2026-12-06",
+      "publishedAt": "2026-12-07",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "sourceUrl": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+          "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
         ],
         [
           "p",
@@ -95,7 +97,112 @@
     },
     {
       "id": "6",
-      "slug": "apple-could-build-an-app-store-for-ai-agents-6",
+      "slug": "tesla-spacex-call-off-merger-over-disagreements-on-6",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "category": "industry",
+      "publishedAt": "2026-12-07",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "7",
+      "slug": "join-google-and-kaggle-s-new-ai-evaluation-intensi-7",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp\">Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open",
+      "category": "breakthrough",
+      "publishedAt": "2026-12-07",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp\">Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open"
+        ],
+        [
+          "p",
+          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "8",
+      "slug": "nvidia-microsoft-and-openai-team-up-to-connect-ai--8",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoper",
+      "category": "industry",
+      "publishedAt": "2026-12-07",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoper"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "9",
+      "slug": "welcome-to-the-age-of-ai-paranoia-9",
+      "title": "Welcome to the age of AI paranoia",
+      "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technolog",
+      "category": "industry",
+      "publishedAt": "2026-12-07",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technolog"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "slug": "what-does-it-mean-to-be-a-scientist-in-a-world-wit-10",
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "summary": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
+      "category": "breakthrough",
+      "publishedAt": "2026-12-07",
+      "source": "MIT News AI",
+      "sourceUrl": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth."
+        ],
+        [
+          "p",
+          "来源：MIT News AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "slug": "apple-could-build-an-app-store-for-ai-agents-11",
       "title": "Apple could build an App Store for AI agents",
       "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But th",
       "category": "industry",
@@ -115,8 +222,8 @@
       ]
     },
     {
-      "id": "7",
-      "slug": "youtube-is-demonetizing-ai-music-7",
+      "id": "12",
+      "slug": "youtube-is-demonetizing-ai-music-12",
       "title": "YouTube is demonetizing AI music",
       "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launchin",
       "category": "industry",
@@ -136,29 +243,8 @@
       ]
     },
     {
-      "id": "8",
-      "slug": "openai-and-anthropic-say-newfound-cryptography-vul-8",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "category": "industry",
-      "publishedAt": "2026-12-05",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "9",
-      "slug": "brooklyn-art-space-faces-backlash-after-hosting-pa-9",
+      "id": "13",
+      "slug": "brooklyn-art-space-faces-backlash-after-hosting-pa-13",
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
       "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against ",
       "category": "industry",
@@ -178,50 +264,8 @@
       ]
     },
     {
-      "id": "10",
-      "slug": "openai-and-anthropic-found-weaknesses-in-internet--10",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The comp",
-      "category": "industry",
-      "publishedAt": "2026-12-05",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The comp"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "11",
-      "slug": "how-to-train-your-robot-with-odyssey-ceo-oliver-ca-11",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical d",
-      "category": "industry",
-      "publishedAt": "2026-12-05",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical d"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "12",
-      "slug": "the-latest-ai-news-we-announced-in-november-2026-12",
+      "id": "14",
+      "slug": "the-latest-ai-news-we-announced-in-november-2026-14",
       "title": "The latest AI news we announced in November 2026",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from November 2026",
       "category": "breakthrough",
@@ -237,27 +281,6 @@
         [
           "p",
           "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "13",
-      "slug": "could-ai-be-used-to-predict-pregnancy-complication-13",
-      "title": "Could AI be used to predict pregnancy complications?",
-      "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
-      "category": "breakthrough",
-      "publishedAt": "2026-12-03",
-      "source": "MIT News AI",
-      "sourceUrl": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes."
-        ],
-        [
-          "p",
-          "来源：MIT News AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     }

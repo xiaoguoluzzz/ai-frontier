@@ -1,12 +1,34 @@
 {
-  "updatedAt": "2026-12-07T04:44:07.913Z",
-  "builtAt": "2026-12-07T04:44:07.913Z",
+  "updatedAt": "2026-12-08T08:42:37.985Z",
+  "builtAt": "2026-12-08T08:42:37.985Z",
   "stale": false,
   "source": "Artificial Analysis",
   "sourceUrl": "https://artificialanalysis.ai/models",
   "items": [
     {
       "id": "1",
+      "slug": "ling-3-2-flash",
+      "name": "Ling 3.2 Flash",
+      "company": "InclusionAI",
+      "openWeights": true,
+      "contextLength": "1M",
+      "releaseDate": "2026-12",
+      "description": "InclusionAI 开源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 32.7。",
+      "features": [
+        "560B 总参数 / 25B 激活参数",
+        "智能指数 32.7",
+        "支持深度推理模式",
+        "输入 $0.075 / 1M tokens，输出 $0.22",
+        "开源权重"
+      ],
+      "modalities": [
+        "文本",
+        "图像",
+        "视频"
+      ]
+    },
+    {
+      "id": "2",
       "slug": "qwen4-35b-a3b",
       "name": "Qwen4 35B A3B (xhigh)",
       "company": "Alibaba",
@@ -28,9 +50,9 @@
       ]
     },
     {
-      "id": "2",
+      "id": "3",
       "slug": "minimax-m4",
-      "name": "MiniMax-M4",
+      "name": "MiniMax-M4 (max)",
       "company": "MiniMax",
       "openWeights": false,
       "contextLength": "1M",
@@ -49,7 +71,7 @@
       ]
     },
     {
-      "id": "3",
+      "id": "4",
       "slug": "glm-5-4",
       "name": "GLM-5.4 (max)",
       "company": "Z AI",
@@ -70,7 +92,7 @@
       ]
     },
     {
-      "id": "4",
+      "id": "5",
       "slug": "amazon-ergo",
       "name": "Amazon Ergo",
       "company": "Amazon",
@@ -90,7 +112,7 @@
       ]
     },
     {
-      "id": "5",
+      "id": "6",
       "slug": "step-5",
       "name": "Step 5",
       "company": "StepFun",
@@ -108,26 +130,6 @@
       "modalities": [
         "文本",
         "图像"
-      ]
-    },
-    {
-      "id": "6",
-      "slug": "ernie-5-5-flash",
-      "name": "ERNIE 5.5 Flash Preview",
-      "company": "Baidu",
-      "openWeights": true,
-      "contextLength": "1M",
-      "releaseDate": "2026-11",
-      "description": "Baidu 开源大模型，2026-11 发布，上下文 1M tokens，Artificial Analysis 智能指数 31.3。",
-      "features": [
-        "280B 总参数 / 14B 激活参数",
-        "智能指数 31.3",
-        "支持深度推理模式",
-        "输入 $0.28 / 1M tokens，输出 $1.13",
-        "开源权重"
-      ],
-      "modalities": [
-        "文本"
       ]
     },
     {
