@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T11:38:16.117Z",
-  "builtAt": "2026-12-10T11:38:16.117Z",
+  "updatedAt": "2026-12-11T12:22:50.084Z",
+  "builtAt": "2026-12-11T12:22:50.084Z",
   "stale": false,
   "sources": [
     "TechCrunch AI",
@@ -11,20 +11,20 @@
   "items": [
     {
       "id": "2",
-      "slug": "openai-says-chatgpt-has-new-interventions-for-conv-2",
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "summary": "GPT-5.5 相关动态：OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims tha",
+      "slug": "the-homeview-8217-s-first-big-update-lets-you-chat-2",
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "summary": "GPT-5.5 相关动态：Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as r",
       "category": "model-release",
-      "publishedAt": "2026-12-09",
+      "publishedAt": "2026-12-10",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "sourceUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
       "relatedModels": [
         "gpt-5-5"
       ],
       "content": [
         [
           "p",
-          "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims tha"
+          "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as r"
         ],
         [
           "p",
@@ -34,20 +34,20 @@
     },
     {
       "id": "3",
-      "slug": "google-is-rolling-out-its-gemini-ai-agent-for-work-3",
-      "title": "Google is rolling out its Gemini AI agent for work",
-      "summary": "Gemini 3 相关动态：Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make speci",
+      "slug": "google-s-new-gemini-transcription-models-are-built-3",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "summary": "Gemini 3 相关动态：Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users ad",
       "category": "model-release",
-      "publishedAt": "2026-12-09",
+      "publishedAt": "2026-12-10",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "sourceUrl": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
       "relatedModels": [
         "gemini-3"
       ],
       "content": [
         [
           "p",
-          "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make speci"
+          "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users ad"
         ],
         [
           "p",
@@ -57,18 +57,20 @@
     },
     {
       "id": "4",
-      "slug": "nothing-plans-to-be-more-than-a-challenger-in-ai-w-4",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "category": "industry",
+      "slug": "gemini-in-chrome-can-now-automatically-apply-saved-4",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "summary": "Gemini 3 相关动态：You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "category": "model-release",
       "publishedAt": "2026-12-10",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "relatedModels": [],
+      "sourceUrl": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "relatedModels": [
+        "gemini-3"
+      ],
       "content": [
         [
           "p",
-          "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
+          "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
         ],
         [
           "p",
@@ -78,18 +80,18 @@
     },
     {
       "id": "5",
-      "slug": "nvidia-just-issued-a-slew-of-new-warnings-about-pr-5",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "category": "industry",
-      "publishedAt": "2026-12-10",
+      "slug": "ai-agent-instinct-rolls-out-its-own-app-ahead-of-w-5",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "category": "model-release",
+      "publishedAt": "2026-12-11",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
+          "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
         ],
         [
           "p",
@@ -99,39 +101,18 @@
     },
     {
       "id": "6",
-      "slug": "reasoning-system-guides-llms-to-choose-the-best-pr-6",
-      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-      "summary": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
-      "category": "breakthrough",
-      "publishedAt": "2026-12-10",
-      "source": "MIT News AI",
-      "sourceUrl": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization."
-        ],
-        [
-          "p",
-          "来源：MIT News AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "7",
-      "slug": "former-product-chief-at-x-launches-trust-infrastru-7",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "slug": "nvidia-8217-s-stock-gives-back-its-huang-bump-enti-6",
+      "title": "Nvidia&#8217;s stock gives back its Huang bump entirely",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
       "category": "industry",
-      "publishedAt": "2026-12-09",
+      "publishedAt": "2026-12-11",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
+          "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
         ],
         [
           "p",
@@ -140,19 +121,40 @@
       ]
     },
     {
-      "id": "8",
-      "slug": "ai-drug-discovery-startup-valkai-hits-1-5b-valuati-8",
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-      "category": "breakthrough",
-      "publishedAt": "2026-12-09",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "id": "7",
+      "slug": "after-outcry-chamberlain-decides-it-doesn-t-own-yo-7",
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain an",
+      "category": "industry",
+      "publishedAt": "2026-12-11",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
+          "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain an"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "8",
+      "slug": "here-is-jensen-huang-8217-s-plan-to-stop-nvidia-ch-8",
+      "title": "Here is Jensen Huang&#8217;s plan to stop Nvidia chip diversion",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "category": "industry",
+      "publishedAt": "2026-12-10",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "The embattled Nvidia CEO testified in Congress for the third time this month."
         ],
         [
           "p",
@@ -162,18 +164,18 @@
     },
     {
       "id": "9",
-      "slug": "nvidia-has-reduced-ceo-jensen-huang-8217-s-salary--9",
-      "title": "Nvidia has reduced CEO Jensen Huang&#8217;s salary to $1",
-      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "slug": "google-engineer-resigns-over-reckless-pace-of-ai-d-9",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
       "category": "industry",
-      "publishedAt": "2026-12-09",
+      "publishedAt": "2026-12-10",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
+          "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
         ],
         [
           "p",
@@ -183,18 +185,18 @@
     },
     {
       "id": "10",
-      "slug": "try-your-google-ai-ultra-plan-in-eligible-coding-a-10",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp\">Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw,",
+      "slug": "new-updates-to-synthid-detector-10",
+      "title": "New updates to SynthID Detector",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp\">Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See wh",
       "category": "breakthrough",
-      "publishedAt": "2026-12-09",
+      "publishedAt": "2026-12-10",
       "source": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp\">Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw,"
+          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp\">Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See wh"
         ],
         [
           "p",
@@ -204,18 +206,18 @@
     },
     {
       "id": "11",
-      "slug": "we-re-co-designing-an-ai-research-assistant-for-po-11",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\">Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South",
+      "slug": "playground-is-expanding-to-more-countries-and-lang-11",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\">Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. S",
       "category": "breakthrough",
-      "publishedAt": "2026-12-09",
+      "publishedAt": "2026-12-10",
       "source": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\">Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South"
+          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\">Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. S"
         ],
         [
           "p",
@@ -225,60 +227,60 @@
     },
     {
       "id": "12",
-      "slug": "matthew-prince-s-security-warning-has-turned-x-int-12",
-      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-      "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holde",
-      "category": "industry",
-      "publishedAt": "2026-12-09",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "slug": "search-live-adds-new-visual-responses-for-your-voi-12",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp\">Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "category": "breakthrough",
+      "publishedAt": "2026-12-10",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holde"
+          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp\">Google Search Live now delivers visual responses to support voice conversations. Get the details."
         ],
         [
           "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
       "id": "13",
-      "slug": "the-transition-to-post-quantum-cryptography-is-urg-13",
-      "title": "The transition to post-quantum cryptography is urgent but confusing",
-      "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptog",
-      "category": "industry",
-      "publishedAt": "2026-12-09",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "slug": "our-work-with-the-farm-bureau-to-support-u-s-farme-13",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp\">We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly fro",
+      "category": "breakthrough",
+      "publishedAt": "2026-12-10",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptog"
+          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp\">We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly fro"
         ],
         [
           "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
       "id": "14",
-      "slug": "new-york-governor-says-she-made-over-500-reforms-w-14",
-      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. ",
+      "slug": "jensen-huang-says-nvidia-will-retain-ownership-of--14",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"reta",
       "category": "industry",
-      "publishedAt": "2026-12-09",
+      "publishedAt": "2026-12-10",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "sourceUrl": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. "
+          "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"reta"
         ],
         [
           "p",
@@ -288,22 +290,22 @@
     },
     {
       "id": "15",
-      "slug": "tackling-society-s-biggest-challenges-with-interdi-15",
-      "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
-      "summary": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
-      "category": "breakthrough",
-      "publishedAt": "2026-12-09",
-      "source": "MIT News AI",
-      "sourceUrl": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
+      "slug": "cryptography-for-normies-15",
+      "title": "Cryptography for normies",
+      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, ",
+      "category": "industry",
+      "publishedAt": "2026-12-10",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future."
+          "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, "
         ],
         [
           "p",
-          "来源：MIT News AI。点击「查看原文」阅读完整报道。"
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     }
