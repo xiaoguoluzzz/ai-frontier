@@ -1,12 +1,34 @@
 {
-  "updatedAt": "2026-12-11T12:22:51.558Z",
-  "builtAt": "2026-12-11T12:22:51.558Z",
+  "updatedAt": "2026-12-12T12:32:04.120Z",
+  "builtAt": "2026-12-12T12:32:04.120Z",
   "stale": false,
   "source": "Artificial Analysis",
   "sourceUrl": "https://artificialanalysis.ai/models",
   "items": [
     {
       "id": "1",
+      "slug": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra (max)",
+      "company": "OpenAI",
+      "openWeights": false,
+      "contextLength": "1M",
+      "releaseDate": "2026-12",
+      "description": "OpenAI 闭源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 64.0。",
+      "features": [
+        "智能指数 64.0",
+        "支持深度推理模式",
+        "输入 $8 / 1M tokens，输出 $40",
+        "闭源商用"
+      ],
+      "modalities": [
+        "文本",
+        "图像",
+        "音频",
+        "视频"
+      ]
+    },
+    {
+      "id": "2",
       "slug": "muse-ember-1-1",
       "name": "Muse Ember 1.1 (max)",
       "company": "Meta",
@@ -26,7 +48,7 @@
       ]
     },
     {
-      "id": "2",
+      "id": "3",
       "slug": "solar-mini-4-5",
       "name": "Solar Mini 4.5",
       "company": "Upstage",
@@ -46,7 +68,7 @@
       ]
     },
     {
-      "id": "3",
+      "id": "4",
       "slug": "ling-3-2-flash",
       "name": "Ling 3.2 Flash",
       "company": "InclusionAI",
@@ -68,7 +90,7 @@
       ]
     },
     {
-      "id": "4",
+      "id": "5",
       "slug": "qwen4-35b-a3b",
       "name": "Qwen4 35B A3B (xhigh)",
       "company": "Alibaba",
@@ -90,7 +112,7 @@
       ]
     },
     {
-      "id": "5",
+      "id": "6",
       "slug": "minimax-m4",
       "name": "MiniMax-M4 (max)",
       "company": "MiniMax",
@@ -111,7 +133,7 @@
       ]
     },
     {
-      "id": "6",
+      "id": "7",
       "slug": "glm-5-4",
       "name": "GLM-5.4 (max)",
       "company": "Z AI",
@@ -132,7 +154,7 @@
       ]
     },
     {
-      "id": "7",
+      "id": "8",
       "slug": "amazon-ergo",
       "name": "Amazon Ergo",
       "company": "Amazon",
@@ -152,7 +174,7 @@
       ]
     },
     {
-      "id": "8",
+      "id": "9",
       "slug": "gemini-4-neon",
       "name": "Gemini 4 Neon (xhigh)",
       "company": "Google",
@@ -171,26 +193,6 @@
         "图像",
         "音频",
         "视频"
-      ]
-    },
-    {
-      "id": "9",
-      "slug": "gpt-6-2-astra",
-      "name": "GPT-6.2 Astra (max)",
-      "company": "OpenAI",
-      "openWeights": false,
-      "contextLength": "1M",
-      "releaseDate": "2026-11",
-      "description": "OpenAI 闭源大模型，2026-11 发布，上下文 1M tokens，Artificial Analysis 智能指数 62.2。",
-      "features": [
-        "智能指数 62.2",
-        "支持深度推理模式",
-        "输入 $8 / 1M tokens，输出 $40",
-        "闭源商用"
-      ],
-      "modalities": [
-        "文本",
-        "图像"
       ]
     },
     {

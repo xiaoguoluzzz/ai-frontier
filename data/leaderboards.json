@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T12:22:51.557Z",
-  "builtAt": "2026-12-11T12:22:51.557Z",
+  "updatedAt": "2026-12-12T12:32:04.119Z",
+  "builtAt": "2026-12-12T12:32:04.119Z",
   "stale": false,
   "boards": [
     {
@@ -10,7 +10,7 @@
       "source": "Artificial Analysis 智能指数",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "智能指数",
-      "updatedAt": "2026-12-11T12:22:51.557Z",
+      "updatedAt": "2026-12-12T12:32:04.119Z",
       "stale": false,
       "entries": [
         {
@@ -23,11 +23,11 @@
         },
         {
           "rank": 2,
-          "model": "GPT-6.2 Astra (max)",
+          "model": "GPT-6.3 Astra (max)",
           "company": "OpenAI",
-          "score": 62.189304109902,
-          "displayScore": "62.2",
-          "barPct": 96
+          "score": 64.0301395661311,
+          "displayScore": "64.0",
+          "barPct": 99
         },
         {
           "rank": 3,
@@ -86,7 +86,7 @@
       "source": "Artificial Analysis 智能指数（近似）",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "智能指数",
-      "updatedAt": "2026-12-11T12:22:51.557Z",
+      "updatedAt": "2026-12-12T12:32:04.119Z",
       "stale": false,
       "entries": [
         {
@@ -99,11 +99,11 @@
         },
         {
           "rank": 2,
-          "model": "GPT-6.2 Astra (max)",
+          "model": "GPT-6.3 Astra (max)",
           "company": "OpenAI",
-          "score": 62.189304109902,
-          "displayScore": "62.2",
-          "barPct": 96
+          "score": 64.0301395661311,
+          "displayScore": "64.0",
+          "barPct": 99
         },
         {
           "rank": 3,
@@ -163,7 +163,7 @@
       "source": "Artificial Analysis（FrontierCode）",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "FrontierCode",
-      "updatedAt": "2026-12-11T12:22:51.557Z",
+      "updatedAt": "2026-12-12T12:32:04.119Z",
       "stale": false,
       "entries": [
         {
@@ -239,7 +239,7 @@
       "source": "Artificial Analysis（GPQA）",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "GPQA",
-      "updatedAt": "2026-12-11T12:22:51.557Z",
+      "updatedAt": "2026-12-12T12:32:04.119Z",
       "stale": false,
       "entries": [
         {
