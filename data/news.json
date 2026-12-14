@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T10:21:25.601Z",
-  "builtAt": "2026-12-13T10:21:25.601Z",
+  "updatedAt": "2026-12-14T11:06:14.587Z",
+  "builtAt": "2026-12-14T11:06:14.587Z",
   "stale": false,
   "sources": [
     "TechCrunch AI",
@@ -11,7 +11,91 @@
   "items": [
     {
       "id": "2",
-      "slug": "google-may-have-paused-its-work-with-data-labeling-2",
+      "slug": "in-2027-apple-could-launch-smart-glasses-and-so-ma-2",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "category": "model-release",
+      "publishedAt": "2026-12-13",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "3",
+      "slug": "claude-users-biggest-request-is-ai-safety-3",
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "category": "model-release",
+      "publishedAt": "2026-12-13",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "4",
+      "slug": "there-8217-s-more-to-the-ai-viking-slop-that-8217--4",
+      "title": "There&#8217;s more to the AI viking slop that&#8217;s circulating the internet",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "category": "industry",
+      "publishedAt": "2026-12-13",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "5",
+      "slug": "researchers-found-that-video-games-like-tetris-can-5",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "category": "industry",
+      "publishedAt": "2026-12-13",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "6",
+      "slug": "google-may-have-paused-its-work-with-data-labeling-6",
       "title": "Google may have paused its work with data labeling startup Mercor",
       "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
       "category": "industry",
@@ -31,71 +115,8 @@
       ]
     },
     {
-      "id": "3",
-      "slug": "ex-openai-and-anthropic-safety-insiders-turn-to-la-3",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "category": "industry",
-      "publishedAt": "2026-12-12",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "4",
-      "slug": "openai-reportedly-sees-major-revenue-slowdown-4",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "category": "industry",
-      "publishedAt": "2026-12-12",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "OpenAI reportedly missed most of its revenue targets in November."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "5",
-      "slug": "zoox-co-founder-8217-s-newest-project-is-a-shape-s-5",
-      "title": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "category": "industry",
-      "publishedAt": "2026-12-12",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "6",
-      "slug": "researchers-derailed-ai-cyberattacks-with-video-ga-6",
+      "id": "7",
+      "slug": "researchers-derailed-ai-cyberattacks-with-video-ga-7",
       "title": "Researchers derailed AI cyberattacks with video games",
       "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable ",
       "category": "industry",
@@ -115,8 +136,8 @@
       ]
     },
     {
-      "id": "7",
-      "slug": "openai-s-new-water-and-power-numbers-are-missing-t-7",
+      "id": "8",
+      "slug": "openai-s-new-water-and-power-numbers-are-missing-t-8",
       "title": "OpenAI’s new water and power numbers are missing the big picture",
       "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatG",
       "category": "industry",
@@ -136,8 +157,8 @@
       ]
     },
     {
-      "id": "8",
-      "slug": "ai-fan-films-have-none-of-their-low-budget-predece-8",
+      "id": "9",
+      "slug": "ai-fan-films-have-none-of-their-low-budget-predece-9",
       "title": "AI fan films have none of their low-budget predecessors’ human charm",
       "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced",
       "category": "industry",
@@ -153,27 +174,6 @@
         [
           "p",
           "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "9",
-      "slug": "spacex-is-building-a-64-foot-wall-around-its-data--9",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "category": "industry",
-      "publishedAt": "2026-12-11",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
