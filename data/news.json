@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T11:06:14.587Z",
-  "builtAt": "2026-12-14T11:06:14.587Z",
+  "updatedAt": "2026-12-15T17:06:53.902Z",
+  "builtAt": "2026-12-15T17:06:53.902Z",
   "stale": false,
   "sources": [
     "TechCrunch AI",
@@ -11,18 +11,18 @@
   "items": [
     {
       "id": "2",
-      "slug": "in-2027-apple-could-launch-smart-glasses-and-so-ma-2",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "category": "model-release",
-      "publishedAt": "2026-12-13",
+      "slug": "nvidia-reportedly-pauses-ai-chip-shipments-to-chin-2",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+      "category": "industry",
+      "publishedAt": "2026-12-15",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+          "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws."
         ],
         [
           "p",
@@ -32,18 +32,18 @@
     },
     {
       "id": "3",
-      "slug": "claude-users-biggest-request-is-ai-safety-3",
-      "title": "Claude users’ biggest request is AI safety",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "category": "model-release",
-      "publishedAt": "2026-12-13",
+      "slug": "freebuff-raises-15m-as-it-bets-ads-can-pay-for-fre-3",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "category": "industry",
+      "publishedAt": "2026-12-15",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+          "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
         ],
         [
           "p",
@@ -53,18 +53,18 @@
     },
     {
       "id": "4",
-      "slug": "there-8217-s-more-to-the-ai-viking-slop-that-8217--4",
-      "title": "There&#8217;s more to the AI viking slop that&#8217;s circulating the internet",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "slug": "uk-8217-s-cma-orders-whatsapp-to-allow-other-ai-ag-4",
+      "title": "UK&#8217;s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
       "category": "industry",
-      "publishedAt": "2026-12-13",
+      "publishedAt": "2026-12-15",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+          "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues"
         ],
         [
           "p",
@@ -74,18 +74,18 @@
     },
     {
       "id": "5",
-      "slug": "researchers-found-that-video-games-like-tetris-can-5",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "category": "industry",
-      "publishedAt": "2026-12-13",
+      "slug": "claude-now-lets-you-create-widgets-on-ios-and-andr-5",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "category": "model-release",
+      "publishedAt": "2026-12-15",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+          "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store."
         ],
         [
           "p",
@@ -95,18 +95,18 @@
     },
     {
       "id": "6",
-      "slug": "google-may-have-paused-its-work-with-data-labeling-6",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "slug": "neuralwatt-says-it-can-double-inference-capacity-w-6",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
       "category": "industry",
-      "publishedAt": "2026-12-12",
+      "publishedAt": "2026-12-15",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "The news is ostensibly unrelated to accusations about Mercor's business in China."
+          "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power."
         ],
         [
           "p",
@@ -116,60 +116,60 @@
     },
     {
       "id": "7",
-      "slug": "researchers-derailed-ai-cyberattacks-with-video-ga-7",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable ",
-      "category": "industry",
-      "publishedAt": "2026-12-12",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "slug": "how-scientists-really-use-ai-according-to-new-data-7",
+      "title": "How scientists really use AI, according to new data",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp\">New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new ques",
+      "category": "breakthrough",
+      "publishedAt": "2026-12-15",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable "
+          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp\">New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new ques"
         ],
         [
           "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
       "id": "8",
-      "slug": "openai-s-new-water-and-power-numbers-are-missing-t-8",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatG",
-      "category": "industry",
-      "publishedAt": "2026-12-12",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "slug": "3-things-we-learned-from-60-million-ai-interaction-8",
+      "title": "3 things we learned from 60 million AI interactions",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp\">AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else ou",
+      "category": "breakthrough",
+      "publishedAt": "2026-12-15",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatG"
+          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp\">AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else ou"
         ],
         [
           "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
       "id": "9",
-      "slug": "ai-fan-films-have-none-of-their-low-budget-predece-9",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced",
+      "slug": "wikimedia-says-its-hardware-costs-have-tripled-and-9",
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13",
       "category": "industry",
-      "publishedAt": "2026-12-12",
+      "publishedAt": "2026-12-15",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced"
+          "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13"
         ],
         [
           "p",
@@ -179,18 +179,18 @@
     },
     {
       "id": "10",
-      "slug": "google-s-synthid-detector-is-checking-for-c2pa-met-10",
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate i",
+      "slug": "former-microsoft-exec-joe-belfiore-is-back-with-a--10",
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to con",
       "category": "industry",
-      "publishedAt": "2026-12-11",
+      "publishedAt": "2026-12-15",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate i"
+          "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to con"
         ],
         [
           "p",
@@ -200,18 +200,18 @@
     },
     {
       "id": "11",
-      "slug": "openai-says-gpt-6-3-astra-now-natively-understands-11",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and tex",
-      "category": "model-release",
-      "publishedAt": "2026-12-11",
+      "slug": "public-s-new-trading-platform-is-built-around-ai-11",
+      "title": "Public’s new trading platform is built around AI",
+      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as ",
+      "category": "industry",
+      "publishedAt": "2026-12-15",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and tex"
+          "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as "
         ],
         [
           "p",
@@ -221,7 +221,70 @@
     },
     {
       "id": "12",
-      "slug": "new-updates-to-synthid-detector-12",
+      "slug": "in-2026-ai-entertainment-was-still-too-sloppy-for--12",
+      "title": "In 2026, AI entertainment was still too sloppy for its own good",
+      "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects t",
+      "category": "industry",
+      "publishedAt": "2026-12-15",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects t"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "slug": "fujifilm-issues-warning-as-vibe-coded-firmware-goe-13",
+      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify spe",
+      "category": "industry",
+      "publishedAt": "2026-12-15",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify spe"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "slug": "dan-huttenlocher-to-step-down-as-dean-of-the-mit-s-14",
+      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+      "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
+      "category": "breakthrough",
+      "publishedAt": "2026-12-14",
+      "source": "MIT News AI",
+      "sourceUrl": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute."
+        ],
+        [
+          "p",
+          "来源：MIT News AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "slug": "new-updates-to-synthid-detector-15",
       "title": "New updates to SynthID Detector",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp\">Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See wh",
       "category": "breakthrough",
@@ -233,69 +296,6 @@
         [
           "p",
           "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp\">Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See wh"
-        ],
-        [
-          "p",
-          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "13",
-      "slug": "playground-is-expanding-to-more-countries-and-lang-13",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\">Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. S",
-      "category": "breakthrough",
-      "publishedAt": "2026-12-10",
-      "source": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\">Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. S"
-        ],
-        [
-          "p",
-          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "14",
-      "slug": "search-live-adds-new-visual-responses-for-your-voi-14",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp\">Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "category": "breakthrough",
-      "publishedAt": "2026-12-10",
-      "source": "Google AI Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp\">Google Search Live now delivers visual responses to support voice conversations. Get the details."
-        ],
-        [
-          "p",
-          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "15",
-      "slug": "our-work-with-the-farm-bureau-to-support-u-s-farme-15",
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp\">We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly fro",
-      "category": "breakthrough",
-      "publishedAt": "2026-12-10",
-      "source": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp\">We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly fro"
         ],
         [
           "p",
