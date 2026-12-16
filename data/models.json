@@ -1,12 +1,33 @@
 {
-  "updatedAt": "2026-12-15T17:06:54.465Z",
-  "builtAt": "2026-12-15T17:06:54.465Z",
+  "updatedAt": "2026-12-16T10:21:06.584Z",
+  "builtAt": "2026-12-16T10:21:06.584Z",
   "stale": false,
   "source": "Artificial Analysis",
   "sourceUrl": "https://artificialanalysis.ai/models",
   "items": [
     {
       "id": "1",
+      "slug": "deepseek-v4-1-flash",
+      "name": "DeepSeek V4.1 Flash 1214 (max)",
+      "company": "DeepSeek",
+      "openWeights": true,
+      "contextLength": "1M",
+      "releaseDate": "2026-12",
+      "description": "DeepSeek 开源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 40.6。",
+      "features": [
+        "552B 总参数 / 16B 激活参数",
+        "智能指数 40.6",
+        "支持深度推理模式",
+        "输入 $0.3 / 1M tokens，输出 $1.2",
+        "开源权重"
+      ],
+      "modalities": [
+        "文本",
+        "图像"
+      ]
+    },
+    {
+      "id": "2",
       "slug": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra (max)",
       "company": "OpenAI",
@@ -28,7 +49,7 @@
       ]
     },
     {
-      "id": "2",
+      "id": "3",
       "slug": "muse-ember-1-1",
       "name": "Muse Ember 1.1 (max)",
       "company": "Meta",
@@ -48,7 +69,7 @@
       ]
     },
     {
-      "id": "3",
+      "id": "4",
       "slug": "solar-mini-4-5",
       "name": "Solar Mini 4.5",
       "company": "Upstage",
@@ -68,7 +89,7 @@
       ]
     },
     {
-      "id": "4",
+      "id": "5",
       "slug": "ling-3-2-flash",
       "name": "Ling 3.2 Flash",
       "company": "InclusionAI",
@@ -90,7 +111,7 @@
       ]
     },
     {
-      "id": "5",
+      "id": "6",
       "slug": "qwen4-35b-a3b",
       "name": "Qwen4 35B A3B (xhigh)",
       "company": "Alibaba",
@@ -112,7 +133,7 @@
       ]
     },
     {
-      "id": "6",
+      "id": "7",
       "slug": "minimax-m4",
       "name": "MiniMax-M4 (max)",
       "company": "MiniMax",
@@ -133,7 +154,7 @@
       ]
     },
     {
-      "id": "7",
+      "id": "8",
       "slug": "glm-5-4",
       "name": "GLM-5.4 (max)",
       "company": "Z AI",
@@ -154,7 +175,7 @@
       ]
     },
     {
-      "id": "8",
+      "id": "9",
       "slug": "amazon-ergo",
       "name": "Amazon Ergo",
       "company": "Amazon",
@@ -174,7 +195,7 @@
       ]
     },
     {
-      "id": "9",
+      "id": "10",
       "slug": "gemini-4-neon",
       "name": "Gemini 4 Neon (xhigh)",
       "company": "Google",
@@ -196,7 +217,7 @@
       ]
     },
     {
-      "id": "10",
+      "id": "11",
       "slug": "gpt-6-2-sol",
       "name": "GPT-6.2 Sol (max)",
       "company": "OpenAI",
@@ -216,7 +237,7 @@
       ]
     },
     {
-      "id": "11",
+      "id": "12",
       "slug": "qwen4-max",
       "name": "Qwen4 Max",
       "company": "Alibaba",
@@ -237,7 +258,7 @@
       ]
     },
     {
-      "id": "12",
+      "id": "13",
       "slug": "gemini-4-hydrogen",
       "name": "Gemini 4 Hydrogen (xhigh)",
       "company": "Google",
@@ -259,7 +280,7 @@
       ]
     },
     {
-      "id": "13",
+      "id": "14",
       "slug": "claude-fable-5-2",
       "name": "Claude Fable 5.2 (max)",
       "company": "Anthropic",
@@ -279,7 +300,7 @@
       ]
     },
     {
-      "id": "14",
+      "id": "15",
       "slug": "inkling-2-small",
       "name": "Inkling 2 Small",
       "company": "Thinking Machines",
@@ -300,7 +321,7 @@
       ]
     },
     {
-      "id": "15",
+      "id": "16",
       "slug": "tencent-hy4",
       "name": "Tencent Hy4",
       "company": "Tencent",
@@ -321,7 +342,7 @@
       ]
     },
     {
-      "id": "16",
+      "id": "17",
       "slug": "mistral-large-4",
       "name": "Mistral Large 4 (high)",
       "company": "Mistral",
@@ -342,7 +363,7 @@
       ]
     },
     {
-      "id": "17",
+      "id": "18",
       "slug": "gemini-4-carbon",
       "name": "Gemini 4 Carbon (high)",
       "company": "Google",
@@ -364,7 +385,7 @@
       ]
     },
     {
-      "id": "18",
+      "id": "19",
       "slug": "gpt-6-1-terra",
       "name": "GPT-6.1 Terra (max)",
       "company": "OpenAI",
@@ -384,7 +405,7 @@
       ]
     },
     {
-      "id": "19",
+      "id": "20",
       "slug": "kimi-k3-1-pro",
       "name": "Kimi K3.1 Pro",
       "company": "Kimi",
@@ -397,27 +418,6 @@
         "智能指数 46.6",
         "支持深度推理模式",
         "输入 $2 / 1M tokens，输出 $10",
-        "开源权重"
-      ],
-      "modalities": [
-        "文本",
-        "图像"
-      ]
-    },
-    {
-      "id": "20",
-      "slug": "deepseek-v4-1-flash-1017",
-      "name": "DeepSeek V4.1 Flash 1017 (max)",
-      "company": "DeepSeek",
-      "openWeights": true,
-      "contextLength": "1M",
-      "releaseDate": "2026-10",
-      "description": "DeepSeek 开源大模型，2026-10 发布，上下文 1M tokens，Artificial Analysis 智能指数 32.4。",
-      "features": [
-        "552B 总参数 / 16B 激活参数",
-        "智能指数 32.4",
-        "支持深度推理模式",
-        "输入 $0.3 / 1M tokens，输出 $1.2",
         "开源权重"
       ],
       "modalities": [
