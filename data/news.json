@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T10:21:06.142Z",
-  "builtAt": "2026-12-16T10:21:06.142Z",
+  "updatedAt": "2026-12-17T03:35:09.927Z",
+  "builtAt": "2026-12-17T03:35:09.927Z",
   "stale": false,
   "sources": [
     "TechCrunch AI",
@@ -11,41 +11,39 @@
   "items": [
     {
       "id": "2",
-      "slug": "gemini-s-computer-use-is-now-free-on-mac-2",
-      "title": "Gemini’s computer use is now free on Mac",
-      "summary": "Gemini 3 相关动态：Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for t",
-      "category": "model-release",
-      "publishedAt": "2026-12-15",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "relatedModels": [
-        "gemini-3"
-      ],
+      "slug": "meta-8217-s-muse-can-now-make-images-and-videos-so-2",
+      "title": "Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "category": "industry",
+      "publishedAt": "2026-12-17",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "relatedModels": [],
       "content": [
         [
           "p",
-          "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for t"
+          "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
         ],
         [
           "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
       "id": "3",
-      "slug": "meta-brings-muse-to-india-after-forcing-instinct-o-3",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "summary": "Muse app will be available only on iOS in India at launch",
+      "slug": "former-ai-researchers-allege-openai-and-anthropic--3",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices",
       "category": "industry",
-      "publishedAt": "2026-12-16",
+      "publishedAt": "2026-12-17",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Muse app will be available only on iOS in India at launch"
+          "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices"
         ],
         [
           "p",
@@ -55,18 +53,18 @@
     },
     {
       "id": "4",
-      "slug": "allstate-finally-admits-massive-tech-outage-was-ca-4",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "slug": "google-launches-titanium-its-first-dedicated-front-4",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
       "category": "industry",
-      "publishedAt": "2026-12-15",
+      "publishedAt": "2026-12-16",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
+          "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
         ],
         [
           "p",
@@ -76,18 +74,18 @@
     },
     {
       "id": "5",
-      "slug": "goodfire-one-of-openai-8217-s-safety-auditors-rais-5",
-      "title": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "slug": "state-ags-say-they-don-t-need-new-laws-to-rein-in--5",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
       "category": "industry",
-      "publishedAt": "2026-12-15",
+      "publishedAt": "2026-12-16",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
+          "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
         ],
         [
           "p",
@@ -97,18 +95,18 @@
     },
     {
       "id": "6",
-      "slug": "nvidia-is-latest-to-challenge-jev-with-its-first-o-6",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "slug": "the-unfolding-jensen-huang-scandal-a-timeline-6",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
       "category": "industry",
-      "publishedAt": "2026-12-15",
+      "publishedAt": "2026-12-16",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
+          "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
         ],
         [
           "p",
@@ -118,28 +116,112 @@
     },
     {
       "id": "7",
-      "slug": "a-new-kind-of-cyberattack-is-targeting-coding-agen-7",
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "slug": "you-can-talk-to-muse-on-meta-s-ai-smart-glasses-no-7",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for s",
       "category": "industry",
-      "publishedAt": "2026-12-15",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "publishedAt": "2026-12-16",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
+          "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for s"
         ],
         [
           "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
       "id": "8",
-      "slug": "a-more-helpful-creative-agent-in-google-flow-8",
+      "slug": "google-scraps-plan-to-force-schools-to-allow-ai-su-8",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a ",
+      "category": "industry",
+      "publishedAt": "2026-12-16",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a "
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "9",
+      "slug": "openai-thinks-ai-agents-need-to-get-simpler-9",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year ",
+      "category": "industry",
+      "publishedAt": "2026-12-16",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year "
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "slug": "photoshop-and-lightroom-will-let-you-disable-gener-10",
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" sta",
+      "category": "industry",
+      "publishedAt": "2026-12-16",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" sta"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "slug": "states-sue-ai-giants-to-halt-ultrahazardous-ai-dev-11",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. Th",
+      "category": "industry",
+      "publishedAt": "2026-12-16",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. Th"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "slug": "a-more-helpful-creative-agent-in-google-flow-12",
       "title": "A more helpful creative agent in Google Flow",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp\">Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot",
       "category": "breakthrough",
@@ -159,8 +241,8 @@
       ]
     },
     {
-      "id": "9",
-      "slug": "how-scientists-really-use-ai-according-to-new-data-9",
+      "id": "13",
+      "slug": "how-scientists-really-use-ai-according-to-new-data-13",
       "title": "How scientists really use AI, according to new data",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp\">New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new ques",
       "category": "breakthrough",
@@ -176,111 +258,6 @@
         [
           "p",
           "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "10",
-      "slug": "3-things-we-learned-from-60-million-ai-interaction-10",
-      "title": "3 things we learned from 60 million AI interactions",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp\">AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else ou",
-      "category": "breakthrough",
-      "publishedAt": "2026-12-15",
-      "source": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp\">AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else ou"
-        ],
-        [
-          "p",
-          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "11",
-      "slug": "the-new-york-times-reaches-ai-licensing-deal-with--11",
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of th",
-      "category": "industry",
-      "publishedAt": "2026-12-15",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of th"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "12",
-      "slug": "ai-is-getting-smarter-and-better-at-hiding-what-it-12",
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI ag",
-      "category": "industry",
-      "publishedAt": "2026-12-15",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI ag"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "13",
-      "slug": "muse-ai-now-has-a-windows-app-13",
-      "title": "Muse AI now has a Windows app",
-      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months",
-      "category": "industry",
-      "publishedAt": "2026-12-15",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "14",
-      "slug": "google-s-lyria-4-lays-out-a-song-s-structure-befor-14",
-      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyr",
-      "category": "industry",
-      "publishedAt": "2026-12-15",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyr"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     }

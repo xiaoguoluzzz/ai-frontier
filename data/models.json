@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T10:21:06.584Z",
-  "builtAt": "2026-12-16T10:21:06.584Z",
+  "updatedAt": "2026-12-17T03:35:10.148Z",
+  "builtAt": "2026-12-17T03:35:10.148Z",
   "stale": false,
   "source": "Artificial Analysis",
   "sourceUrl": "https://artificialanalysis.ai/models",
@@ -157,11 +157,11 @@
       "id": "8",
       "slug": "glm-5-4",
       "name": "GLM-5.4 (max)",
-      "company": "Z AI",
+      "company": "Z.ai",
       "openWeights": false,
       "contextLength": "1M",
       "releaseDate": "2026-12",
-      "description": "Z AI 闭源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 41.7。",
+      "description": "Z.ai 闭源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 41.7。",
       "features": [
         "智能指数 41.7",
         "支持深度推理模式",

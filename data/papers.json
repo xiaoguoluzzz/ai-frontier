@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T10:21:06.583Z",
-  "builtAt": "2026-12-16T10:21:06.583Z",
+  "updatedAt": "2026-12-17T03:35:10.147Z",
+  "builtAt": "2026-12-17T03:35:10.147Z",
   "stale": false,
   "sources": [
     "arXiv cs.AI",
@@ -95,6 +95,50 @@
       "date": "2026-12-16",
       "summary": "arXiv:2612.23041v1 Announce Type: new Abstract: Many medical decisions are naturally bounded: selecting among diagnostic alternatives, answering structured clinical questions, or choosing among predefined findings does not require generatin",
       "category": "数学推理"
+    },
+    {
+      "id": "p9",
+      "slug": "mpmmine-leaderboard-a-platform-for-systematic-eval-9",
+      "title": "MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms",
+      "authors": "arXiv cs.LG",
+      "venue": "2026-12-16 · arXiv cs.LG",
+      "link": "https://arxiv.org/abs/2612.23039",
+      "date": "2026-12-16",
+      "summary": "arXiv:2612.23039v1 Announce Type: new Abstract: Constraint Acquisition and Mathematical Programming (MP) model mining from domain knowledge artifacts have been reported in ways that are hard to compare and reproduce. This is due to the abse",
+      "category": "模型架构"
+    },
+    {
+      "id": "p10",
+      "slug": "h2mtp-hierarchical-hyperbolic-learning-with-predic-10",
+      "title": "H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
+      "authors": "arXiv cs.LG",
+      "venue": "2026-12-16 · arXiv cs.LG",
+      "link": "https://arxiv.org/abs/2612.23073",
+      "date": "2026-12-16",
+      "summary": "arXiv:2612.23073v1 Announce Type: new Abstract: Predicting future trajectories from GPS traces underpins intelligent routing, fleet dispatch, and traffic control. Real-world urban mobility observations, however, are highly unevenly distribu",
+      "category": "数学推理"
+    },
+    {
+      "id": "p11",
+      "slug": "deep-latent-state-propagation-for-autoregressive-t-11",
+      "title": "Deep Latent State Propagation for Autoregressive Transformers",
+      "authors": "arXiv cs.LG",
+      "venue": "2026-12-16 · arXiv cs.LG",
+      "link": "https://arxiv.org/abs/2612.23076",
+      "date": "2026-12-16",
+      "summary": "arXiv:2612.23076v1 Announce Type: new Abstract: We introduce Deep Latent State Propagation (DLSP), a doubled-width Prelude-Core-Coda autoregressive Transformer that passes a continuous latent state directly from near the output of one token",
+      "category": "模型架构"
+    },
+    {
+      "id": "p12",
+      "slug": "gaussw-momentum-with-per-weight-step-sizes-from-th-12",
+      "title": "GaussW: Momentum with Per-Weight Step Sizes from the Weight Distribution",
+      "authors": "arXiv cs.LG",
+      "venue": "2026-12-16 · arXiv cs.LG",
+      "link": "https://arxiv.org/abs/2612.23077",
+      "date": "2026-12-16",
+      "summary": "arXiv:2612.23077v1 Announce Type: new Abstract: Adaptive optimizers set each weight's step size from a second-moment estimate of its gradient. We study a different signal: the weight's own position in its tensor. GaussW keeps a single momen",
+      "category": "其它"
     }
   ]
 }
