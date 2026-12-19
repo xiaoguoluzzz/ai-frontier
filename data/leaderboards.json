@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T02:49:43.139Z",
-  "builtAt": "2026-12-18T02:49:43.139Z",
+  "updatedAt": "2026-12-19T02:46:11.004Z",
+  "builtAt": "2026-12-19T02:46:11.004Z",
   "stale": false,
   "boards": [
     {
@@ -10,72 +10,72 @@
       "source": "Artificial Analysis 智能指数",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "智能指数",
-      "updatedAt": "2026-12-18T02:49:43.139Z",
+      "updatedAt": "2026-12-19T02:46:11.004Z",
       "stale": false,
       "entries": [
         {
           "rank": 1,
           "model": "Claude Fable 5.2 (max)",
           "company": "Anthropic",
-          "score": 64.7656159586463,
-          "displayScore": "64.8",
+          "score": 61.6210085199667,
+          "displayScore": "61.6",
           "barPct": 100
         },
         {
           "rank": 2,
           "model": "GPT-6.3 Astra (max)",
           "company": "OpenAI",
-          "score": 64.0301395661311,
-          "displayScore": "64.0",
-          "barPct": 99
+          "score": 61.4582919833131,
+          "displayScore": "61.5",
+          "barPct": 100
         },
         {
           "rank": 3,
           "model": "Gemini 4 Neon (xhigh)",
           "company": "Google",
-          "score": 61.5497642907825,
-          "displayScore": "61.5",
-          "barPct": 95
+          "score": 59.1047350754494,
+          "displayScore": "59.1",
+          "barPct": 96
         },
         {
           "rank": 4,
-          "model": "Gemini 4 Carbon (high)",
-          "company": "Google",
-          "score": 60.1267489305361,
-          "displayScore": "60.1",
-          "barPct": 93
+          "model": "Claude Opus 5.5 (max)",
+          "company": "Anthropic",
+          "score": 55.1326026904028,
+          "displayScore": "55.1",
+          "barPct": 89
         },
         {
           "rank": 5,
-          "model": "Claude Opus 5.5 (max)",
-          "company": "Anthropic",
-          "score": 59.1249717392035,
-          "displayScore": "59.1",
-          "barPct": 91
+          "model": "Gemini 4 Carbon (high)",
+          "company": "Google",
+          "score": 55.1224907887534,
+          "displayScore": "55.1",
+          "barPct": 89
         },
         {
           "rank": 6,
-          "model": "GPT-6.2 Sol (max)",
-          "company": "OpenAI",
-          "score": 57.2576209885477,
-          "displayScore": "57.3",
-          "barPct": 88
+          "model": "Gemini Helium (xhigh)",
+          "company": "Google",
+          "score": 54.7610961734445,
+          "displayScore": "54.8",
+          "barPct": 89
         },
         {
           "rank": 7,
-          "model": "Claude Sonnet 5.5 (max)",
-          "company": "Anthropic",
-          "score": 54.7282014953324,
-          "displayScore": "54.7",
-          "barPct": 85
+          "model": "GPT-6.2 Sol (max)",
+          "company": "OpenAI",
+          "score": 53.8089402758824,
+          "displayScore": "53.8",
+          "barPct": 87
         },
         {
           "rank": 8,
-          "model": "Gemini 4 Hydrogen (xhigh)",
-          "company": "Google",
-          "score": 54.0707438832693,
-          "displayScore": "54.1",
-          "barPct": 83
+          "model": "Claude Sonnet 5.5 (max)",
+          "company": "Anthropic",
+          "score": 51.9579804656421,
+          "displayScore": "52.0",
+          "barPct": 84
         }
       ]
     },
@@ -86,72 +86,72 @@
       "source": "Artificial Analysis 智能指数（近似）",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "智能指数",
-      "updatedAt": "2026-12-18T02:49:43.139Z",
+      "updatedAt": "2026-12-19T02:46:11.004Z",
       "stale": false,
       "entries": [
         {
           "rank": 1,
           "model": "Claude Fable 5.2 (max)",
           "company": "Anthropic",
-          "score": 64.7656159586463,
-          "displayScore": "64.8",
+          "score": 61.6210085199667,
+          "displayScore": "61.6",
           "barPct": 100
         },
         {
           "rank": 2,
           "model": "GPT-6.3 Astra (max)",
           "company": "OpenAI",
-          "score": 64.0301395661311,
-          "displayScore": "64.0",
-          "barPct": 99
+          "score": 61.4582919833131,
+          "displayScore": "61.5",
+          "barPct": 100
         },
         {
           "rank": 3,
           "model": "Gemini 4 Neon (xhigh)",
           "company": "Google",
-          "score": 61.5497642907825,
-          "displayScore": "61.5",
-          "barPct": 95
+          "score": 59.1047350754494,
+          "displayScore": "59.1",
+          "barPct": 96
         },
         {
           "rank": 4,
-          "model": "Gemini 4 Carbon (high)",
-          "company": "Google",
-          "score": 60.1267489305361,
-          "displayScore": "60.1",
-          "barPct": 93
+          "model": "Claude Opus 5.5 (max)",
+          "company": "Anthropic",
+          "score": 55.1326026904028,
+          "displayScore": "55.1",
+          "barPct": 89
         },
         {
           "rank": 5,
-          "model": "Claude Opus 5.5 (max)",
-          "company": "Anthropic",
-          "score": 59.1249717392035,
-          "displayScore": "59.1",
-          "barPct": 91
+          "model": "Gemini 4 Carbon (high)",
+          "company": "Google",
+          "score": 55.1224907887534,
+          "displayScore": "55.1",
+          "barPct": 89
         },
         {
           "rank": 6,
-          "model": "GPT-6.2 Sol (max)",
-          "company": "OpenAI",
-          "score": 57.2576209885477,
-          "displayScore": "57.3",
-          "barPct": 88
+          "model": "Gemini Helium (xhigh)",
+          "company": "Google",
+          "score": 54.7610961734445,
+          "displayScore": "54.8",
+          "barPct": 89
         },
         {
           "rank": 7,
-          "model": "Claude Sonnet 5.5 (max)",
-          "company": "Anthropic",
-          "score": 54.7282014953324,
-          "displayScore": "54.7",
-          "barPct": 85
+          "model": "GPT-6.2 Sol (max)",
+          "company": "OpenAI",
+          "score": 53.8089402758824,
+          "displayScore": "53.8",
+          "barPct": 87
         },
         {
           "rank": 8,
-          "model": "Gemini 4 Hydrogen (xhigh)",
-          "company": "Google",
-          "score": 54.0707438832693,
-          "displayScore": "54.1",
-          "barPct": 83
+          "model": "Claude Sonnet 5.5 (max)",
+          "company": "Anthropic",
+          "score": 51.9579804656421,
+          "displayScore": "52.0",
+          "barPct": 84
         }
       ],
       "approx": true
@@ -164,7 +164,7 @@
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "FrontierCode",
       "updatedAt": "2026-12-18T02:49:43.139Z",
-      "stale": false,
+      "stale": true,
       "entries": [
         {
           "rank": 1,
@@ -235,20 +235,76 @@
     {
       "id": "reasoning",
       "name": "通用推理",
-      "description": "评估模型的逻辑推理和问题求解能力（GPQA 基准）",
-      "source": "Artificial Analysis（GPQA）",
+      "description": "评估模型的逻辑推理和问题求解能力（HLE 基准）",
+      "source": "Artificial Analysis（HLE）",
       "sourceUrl": "https://artificialanalysis.ai/models",
-      "scoreLabel": "GPQA",
-      "updatedAt": "2026-12-18T02:49:43.139Z",
+      "scoreLabel": "HLE",
+      "updatedAt": "2026-12-19T02:46:11.004Z",
       "stale": false,
       "entries": [
         {
           "rank": 1,
-          "model": "K2 Horizon 375B A23B",
-          "company": "Institute of Foundation Models",
-          "score": 0.872727272727273,
-          "displayScore": "87.3%",
+          "model": "Claude Fable 5.2 (max)",
+          "company": "Anthropic",
+          "score": 0.742817423540315,
+          "displayScore": "74.3%",
           "barPct": 100
+        },
+        {
+          "rank": 2,
+          "model": "Claude Opus 5.5 (max)",
+          "company": "Anthropic",
+          "score": 0.613531047265987,
+          "displayScore": "61.4%",
+          "barPct": 83
+        },
+        {
+          "rank": 3,
+          "model": "Claude Sonnet 5.5 (max)",
+          "company": "Anthropic",
+          "score": 0.549582947173309,
+          "displayScore": "55.0%",
+          "barPct": 74
+        },
+        {
+          "rank": 4,
+          "model": "Muse Wonder Full (max)",
+          "company": "Meta",
+          "score": 0.536144578313253,
+          "displayScore": "53.6%",
+          "barPct": 72
+        },
+        {
+          "rank": 5,
+          "model": "Kimi K3.1 Pro",
+          "company": "Kimi",
+          "score": 0.524559777571826,
+          "displayScore": "52.5%",
+          "barPct": 71
+        },
+        {
+          "rank": 6,
+          "model": "Muse Wonder (max)",
+          "company": "Meta",
+          "score": 0.500926784059314,
+          "displayScore": "50.1%",
+          "barPct": 67
+        },
+        {
+          "rank": 7,
+          "model": "GPT-6.1 Terra (max)",
+          "company": "OpenAI",
+          "score": 0.462465245597776,
+          "displayScore": "46.2%",
+          "barPct": 62
+        },
+        {
+          "rank": 8,
+          "model": "Claude Haiku 5.5 (max)",
+          "company": "Anthropic",
+          "score": 0.443929564411492,
+          "displayScore": "44.4%",
+          "barPct": 60
         }
       ]
     }

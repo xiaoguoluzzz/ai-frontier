@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T02:49:42.600Z",
-  "builtAt": "2026-12-18T02:49:42.600Z",
+  "updatedAt": "2026-12-19T02:46:10.739Z",
+  "builtAt": "2026-12-19T02:46:10.739Z",
   "stale": false,
   "sources": [
     "TechCrunch AI",
@@ -11,9 +11,164 @@
   "items": [
     {
       "id": "2",
-      "slug": "thinking-machines-launches-its-real-time-ai-model--2",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "slug": "how-we-built-intelligent-ui-in-chatgpt-2",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "GPT-5.5 相关动态：Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "category": "model-release",
+      "publishedAt": "2026-12-18",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui",
+      "relatedModels": [
+        "gpt-5-5"
+      ],
+      "content": [
+        [
+          "p",
+          "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+        ],
+        [
+          "p",
+          "来源：OpenAI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "3",
+      "slug": "how-a-small-wealth-firm-puts-chatgpt-codex-and-dot-3",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "GPT-5.5 相关动态：Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "category": "model-release",
+      "publishedAt": "2026-12-18",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "relatedModels": [
+        "gpt-5-5"
+      ],
+      "content": [
+        [
+          "p",
+          "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+        ],
+        [
+          "p",
+          "来源：OpenAI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "4",
+      "slug": "chatgpt-s-skydive-voice-control-is-now-on-windows-4",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "summary": "GPT-5.5 相关动态：OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affor",
+      "category": "model-release",
+      "publishedAt": "2026-12-18",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "relatedModels": [
+        "gpt-5-5"
+      ],
+      "content": [
+        [
+          "p",
+          "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affor"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "5",
+      "slug": "openai-adds-live-video-chat-to-chatgpt-5",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "summary": "GPT-5.5 相关动态：This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "category": "model-release",
+      "publishedAt": "2026-12-18",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "relatedModels": [
+        "gpt-5-5"
+      ],
+      "content": [
+        [
+          "p",
+          "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "6",
+      "slug": "a16z-star-martin-casado-on-why-we-shouldn-8217-t-f-6",
+      "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "category": "industry",
+      "publishedAt": "2026-12-18",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "7",
+      "slug": "eff-calls-on-google-to-let-everyone-turn-off-ai-in-7",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "category": "industry",
+      "publishedAt": "2026-12-18",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "8",
+      "slug": "anthropic-wants-to-pace-ai-development-wall-street-8",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "category": "industry",
+      "publishedAt": "2026-12-18",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "9",
+      "slug": "thinking-machines-launches-its-real-time-ai-model--9",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
       "category": "industry",
       "publishedAt": "2026-12-18",
       "source": "TechCrunch AI",
@@ -22,7 +177,7 @@
       "content": [
         [
           "p",
-          "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+          "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
         ],
         [
           "p",
@@ -31,29 +186,71 @@
       ]
     },
     {
-      "id": "3",
-      "slug": "india-s-deep-tech-ambitions-collide-with-its-vcs-r-3",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "category": "industry",
+      "id": "10",
+      "slug": "google-s-2026-year-in-review-research-breakthrough-10",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp\">Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "category": "breakthrough",
       "publishedAt": "2026-12-18",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp\">Look back on a year of progress at Google that transformed how people work, create, and solve problems."
         ],
         [
           "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
-      "id": "4",
-      "slug": "meta-s-massive-ai-data-center-is-putting-congress--4",
+      "id": "11",
+      "slug": "ftc-and-doj-say-that-reverse-acquihires-need-to-go-11",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) is",
+      "category": "industry",
+      "publishedAt": "2026-12-18",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) is"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "slug": "anthropic-wants-scientists-to-test-claude-s-thousa-12",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 millio",
+      "category": "model-release",
+      "publishedAt": "2026-12-18",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 millio"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "slug": "meta-s-massive-ai-data-center-is-putting-congress--13",
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
       "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills whe",
       "category": "industry",
@@ -73,71 +270,29 @@
       ]
     },
     {
-      "id": "5",
-      "slug": "grok-offered-suicide-advice-to-a-man-who-gambled-a-5",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "category": "industry",
-      "publishedAt": "2026-12-17",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "id": "14",
+      "slug": "concerto-biosciences-is-tapping-into-the-power-of--14",
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+      "category": "breakthrough",
+      "publishedAt": "2026-12-18",
+      "source": "MIT News AI",
+      "sourceUrl": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+          "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products."
         ],
         [
           "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+          "来源：MIT News AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
-      "id": "6",
-      "slug": "mercor-acknowledges-customers-paused-projects-afte-6",
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-      "category": "industry",
-      "publishedAt": "2026-12-17",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "7",
-      "slug": "lutnick-stands-by-embattled-nvidia-ceo-jensen-huan-7",
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-      "category": "industry",
-      "publishedAt": "2026-12-17",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "8",
-      "slug": "introducing-embeddinggemma-for-biomedicine-8",
+      "id": "15",
+      "slug": "introducing-embeddinggemma-for-biomedicine-15",
       "title": "Introducing EmbeddingGemma for Biomedicine",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp\">Build private, multimodal search and classification across text, images, and single-cell data with Embed",
       "category": "breakthrough",
@@ -157,8 +312,8 @@
       ]
     },
     {
-      "id": "9",
-      "slug": "try-the-new-google-finance-app-on-ios-for-real-tim-9",
+      "id": "16",
+      "slug": "try-the-new-google-finance-app-on-ios-for-real-tim-16",
       "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp\">The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant A",
       "category": "breakthrough",
@@ -178,8 +333,8 @@
       ]
     },
     {
-      "id": "10",
-      "slug": "what-artists-taught-us-about-creative-tools-in-202-10",
+      "id": "17",
+      "slug": "what-artists-taught-us-about-creative-tools-in-202-17",
       "title": "What artists taught us about creative tools in 2026",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp\">Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 20",
       "category": "breakthrough",
@@ -195,111 +350,6 @@
         [
           "p",
           "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "11",
-      "slug": "congress-found-a-guy-they-re-madder-at-than-jensen-11",
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia ch",
-      "category": "industry",
-      "publishedAt": "2026-12-17",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia ch"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "12",
-      "slug": "people-are-going-viral-turning-gpt-6-3-astra-into--12",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would prob",
-      "category": "model-release",
-      "publishedAt": "2026-12-17",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would prob"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "13",
-      "slug": "you-can-use-claude-to-dictate-text-in-other-apps-a-13",
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write",
-      "category": "model-release",
-      "publishedAt": "2026-12-17",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "14",
-      "slug": "signal-s-meredith-whittaker-warns-ai-could-end-pri-14",
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI rese",
-      "category": "industry",
-      "publishedAt": "2026-12-17",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI rese"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "15",
-      "slug": "to-adapt-an-ai-model-to-a-small-device-keep-its-tr-15",
-      "title": "To adapt an AI model to a small device, keep its training notes concise",
-      "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
-      "category": "breakthrough",
-      "publishedAt": "2026-12-17",
-      "source": "MIT News AI",
-      "sourceUrl": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power."
-        ],
-        [
-          "p",
-          "来源：MIT News AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     }
