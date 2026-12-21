@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T02:27:55.668Z",
-  "builtAt": "2026-12-20T02:27:55.668Z",
+  "updatedAt": "2026-12-21T02:46:09.488Z",
+  "builtAt": "2026-12-21T02:46:09.488Z",
   "stale": false,
   "sources": [
     "TechCrunch AI",
@@ -57,41 +57,18 @@
     },
     {
       "id": "4",
-      "slug": "chatgpt-s-skydive-voice-control-is-now-on-windows-4",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "summary": "GPT-5.5 相关动态：OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affor",
-      "category": "model-release",
-      "publishedAt": "2026-12-18",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "relatedModels": [
-        "gpt-5-5"
-      ],
-      "content": [
-        [
-          "p",
-          "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affor"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "5",
-      "slug": "faa-whistleblower-says-ai-rollout-is-leaving-air-t-5",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "slug": "in-india-astrology-apps-have-overtaken-dating-apps-4",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
       "category": "industry",
-      "publishedAt": "2026-12-19",
+      "publishedAt": "2026-12-21",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "sourceUrl": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+          "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
         ],
         [
           "p",
@@ -100,19 +77,40 @@
       ]
     },
     {
-      "id": "6",
-      "slug": "is-anthropic-restricting-ai-research-for-safety-or-6",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "category": "breakthrough",
-      "publishedAt": "2026-12-19",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "id": "5",
+      "slug": "openai-says-an-experimental-ai-model-unexpectedly--5",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had be",
+      "category": "industry",
+      "publishedAt": "2026-12-21",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Anthropic said, \"We expect this approach to be unpopular.\""
+          "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had be"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "6",
+      "slug": "8216-dune-8217-director-says-8216-there-s-no-ai-in-6",
+      "title": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "category": "industry",
+      "publishedAt": "2026-12-20",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "\"If it replaces human creativity, then there's a problem.\""
         ],
         [
           "p",
@@ -122,7 +120,91 @@
     },
     {
       "id": "7",
-      "slug": "the-year-ai-got-better-and-the-backlash-got-worse-7",
+      "slug": "us-senate-passes-new-chip-export-controls-7",
+      "title": "US Senate passes new chip export controls",
+      "summary": "The House could take up the bill on Monday.",
+      "category": "industry",
+      "publishedAt": "2026-12-20",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "The House could take up the bill on Monday."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "8",
+      "slug": "timoth-e-chalamet-closes-snl-with-a-plea-for-ai-gu-8",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "category": "industry",
+      "publishedAt": "2026-12-20",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "9",
+      "slug": "a16z-8217-s-martin-casado-has-been-so-successful-i-9",
+      "title": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "category": "industry",
+      "publishedAt": "2026-12-20",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "slug": "openai-claims-to-have-solved-another-prestigious-m-10",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achiev",
+      "category": "industry",
+      "publishedAt": "2026-12-20",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achiev"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "slug": "the-year-ai-got-better-and-the-backlash-got-worse-11",
       "title": "The year AI got better, and the backlash got worse",
       "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models",
       "category": "industry",
@@ -142,8 +224,8 @@
       ]
     },
     {
-      "id": "8",
-      "slug": "of-course-ai-can-t-make-gta-vi-8",
+      "id": "12",
+      "slug": "of-course-ai-can-t-make-gta-vi-12",
       "title": "Of course AI can’t make GTA VI",
       "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, bu",
       "category": "industry",
@@ -163,8 +245,8 @@
       ]
     },
     {
-      "id": "9",
-      "slug": "our-favorite-installer-things-of-2026-9",
+      "id": "13",
+      "slug": "our-favorite-installer-things-of-2026-13",
       "title": "Our favorite Installer things of 2026",
       "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been readin",
       "category": "industry",
@@ -184,71 +266,8 @@
       ]
     },
     {
-      "id": "10",
-      "slug": "a16z-star-martin-casado-on-why-we-shouldn-8217-t-f-10",
-      "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "category": "industry",
-      "publishedAt": "2026-12-18",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "11",
-      "slug": "eff-calls-on-google-to-let-everyone-turn-off-ai-in-11",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "category": "industry",
-      "publishedAt": "2026-12-18",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "12",
-      "slug": "anthropic-wants-to-pace-ai-development-wall-street-12",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "category": "industry",
-      "publishedAt": "2026-12-18",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "13",
-      "slug": "google-s-2026-year-in-review-research-breakthrough-13",
+      "id": "14",
+      "slug": "google-s-2026-year-in-review-research-breakthrough-14",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp\">Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
       "category": "breakthrough",
@@ -264,27 +283,6 @@
         [
           "p",
           "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "14",
-      "slug": "ftc-and-doj-say-that-reverse-acquihires-need-to-go-14",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) is",
-      "category": "industry",
-      "publishedAt": "2026-12-18",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) is"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
