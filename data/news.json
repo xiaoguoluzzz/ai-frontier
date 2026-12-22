@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T02:46:09.488Z",
-  "builtAt": "2026-12-21T02:46:09.488Z",
+  "updatedAt": "2026-12-22T04:27:04.327Z",
+  "builtAt": "2026-12-22T04:27:04.327Z",
   "stale": false,
   "sources": [
     "TechCrunch AI",
@@ -11,64 +11,60 @@
   "items": [
     {
       "id": "2",
-      "slug": "how-we-built-intelligent-ui-in-chatgpt-2",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "summary": "GPT-5.5 相关动态：Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "category": "model-release",
-      "publishedAt": "2026-12-18",
-      "source": "OpenAI",
-      "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui",
-      "relatedModels": [
-        "gpt-5-5"
-      ],
+      "slug": "microsoft-ceo-blasts-ai-labs-for-creating-a-cybers-2",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "category": "industry",
+      "publishedAt": "2026-12-21",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "relatedModels": [],
       "content": [
         [
           "p",
-          "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+          "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
         ],
         [
           "p",
-          "来源：OpenAI。点击「查看原文」阅读完整报道。"
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
       "id": "3",
-      "slug": "how-a-small-wealth-firm-puts-chatgpt-codex-and-dot-3",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "summary": "GPT-5.5 相关动态：Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "category": "model-release",
-      "publishedAt": "2026-12-18",
-      "source": "OpenAI",
-      "sourceUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "relatedModels": [
-        "gpt-5-5"
-      ],
+      "slug": "openai-is-loosening-restrictions-on-its-models-for-3",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "category": "industry",
+      "publishedAt": "2026-12-21",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "relatedModels": [],
       "content": [
         [
           "p",
-          "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+          "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
         ],
         [
           "p",
-          "来源：OpenAI。点击「查看原文」阅读完整报道。"
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
       "id": "4",
-      "slug": "in-india-astrology-apps-have-overtaken-dating-apps-4",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "slug": "google-blames-8216-editorial-lapse-8217-for-delete-4",
+      "title": "Google blames &#8216;editorial lapse&#8217; for deleted blog post on AI search and traffic declines",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
       "category": "industry",
       "publishedAt": "2026-12-21",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+          "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
         ],
         [
           "p",
@@ -78,39 +74,39 @@
     },
     {
       "id": "5",
-      "slug": "openai-says-an-experimental-ai-model-unexpectedly--5",
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had be",
-      "category": "industry",
+      "slug": "anthropic-releases-new-sonnet-and-opus-models-with-5",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "summary": "Pricing will remain the same for both models.",
+      "category": "model-release",
       "publishedAt": "2026-12-21",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had be"
+          "Pricing will remain the same for both models."
         ],
         [
           "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
       "id": "6",
-      "slug": "8216-dune-8217-director-says-8216-there-s-no-ai-in-6",
-      "title": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’",
-      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "slug": "another-ai-employee-leaves-google-over-frontier-pa-6",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
       "category": "industry",
-      "publishedAt": "2026-12-20",
+      "publishedAt": "2026-12-21",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "\"If it replaces human creativity, then there's a problem.\""
+          "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
         ],
         [
           "p",
@@ -120,81 +116,81 @@
     },
     {
       "id": "7",
-      "slug": "us-senate-passes-new-chip-export-controls-7",
-      "title": "US Senate passes new chip export controls",
-      "summary": "The House could take up the bill on Monday.",
-      "category": "industry",
-      "publishedAt": "2026-12-20",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "slug": "70-of-our-most-helpful-tips-and-prompts-of-2026-7",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp\">Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode ",
+      "category": "breakthrough",
+      "publishedAt": "2026-12-21",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "The House could take up the bill on Monday."
+          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp\">Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode "
         ],
         [
           "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
       "id": "8",
-      "slug": "timoth-e-chalamet-closes-snl-with-a-plea-for-ai-gu-8",
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "slug": "nvidia-scandal-propels-congress-to-crack-down-on-c-8",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package t",
       "category": "industry",
-      "publishedAt": "2026-12-20",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "publishedAt": "2026-12-21",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
+          "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package t"
         ],
         [
           "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
       "id": "9",
-      "slug": "a16z-8217-s-martin-casado-has-been-so-successful-i-9",
-      "title": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
-      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-      "category": "industry",
-      "publishedAt": "2026-12-20",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "slug": "anthropic-debuts-new-models-with-controversial-res-9",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced ",
+      "category": "breakthrough",
+      "publishedAt": "2026-12-21",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+          "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced "
         ],
         [
           "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
     {
       "id": "10",
-      "slug": "openai-claims-to-have-solved-another-prestigious-m-10",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achiev",
+      "slug": "nilay-patel-answers-your-questions-about-bill-gate-10",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising producer of the program, joined of course by",
       "category": "industry",
-      "publishedAt": "2026-12-20",
+      "publishedAt": "2026-12-21",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "sourceUrl": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achiev"
+          "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising producer of the program, joined of course by"
         ],
         [
           "p",
@@ -204,18 +200,18 @@
     },
     {
       "id": "11",
-      "slug": "the-year-ai-got-better-and-the-backlash-got-worse-11",
-      "title": "The year AI got better, and the backlash got worse",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models",
+      "slug": "instinct-is-the-first-ai-agent-given-access-to-ama-11",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, ",
       "category": "industry",
-      "publishedAt": "2026-12-19",
+      "publishedAt": "2026-12-21",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "sourceUrl": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models"
+          "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, "
         ],
         [
           "p",
@@ -225,18 +221,18 @@
     },
     {
       "id": "12",
-      "slug": "of-course-ai-can-t-make-gta-vi-12",
-      "title": "Of course AI can’t make GTA VI",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, bu",
+      "slug": "when-we-look-at-ai-all-we-see-is-ourselves-12",
+      "title": "When we look at AI all we see is ourselves",
+      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, ",
       "category": "industry",
-      "publishedAt": "2026-12-19",
+      "publishedAt": "2026-12-21",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, bu"
+          "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, "
         ],
         [
           "p",
@@ -246,28 +242,7 @@
     },
     {
       "id": "13",
-      "slug": "our-favorite-installer-things-of-2026-13",
-      "title": "Our favorite Installer things of 2026",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been readin",
-      "category": "industry",
-      "publishedAt": "2026-12-19",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been readin"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "14",
-      "slug": "google-s-2026-year-in-review-research-breakthrough-14",
+      "slug": "google-s-2026-year-in-review-research-breakthrough-13",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp\">Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
       "category": "breakthrough",
@@ -287,8 +262,8 @@
       ]
     },
     {
-      "id": "15",
-      "slug": "concerto-biosciences-is-tapping-into-the-power-of--15",
+      "id": "14",
+      "slug": "concerto-biosciences-is-tapping-into-the-power-of--14",
       "title": "Concerto Biosciences is tapping into the power of microbial communities",
       "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
       "category": "breakthrough",
@@ -308,8 +283,8 @@
       ]
     },
     {
-      "id": "16",
-      "slug": "introducing-embeddinggemma-for-biomedicine-16",
+      "id": "15",
+      "slug": "introducing-embeddinggemma-for-biomedicine-15",
       "title": "Introducing EmbeddingGemma for Biomedicine",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp\">Build private, multimodal search and classification across text, images, and single-cell data with Embed",
       "category": "breakthrough",
@@ -321,27 +296,6 @@
         [
           "p",
           "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp\">Build private, multimodal search and classification across text, images, and single-cell data with Embed"
-        ],
-        [
-          "p",
-          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "17",
-      "slug": "try-the-new-google-finance-app-on-ios-for-real-tim-17",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp\">The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant A",
-      "category": "breakthrough",
-      "publishedAt": "2026-12-17",
-      "source": "Google AI Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp\">The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant A"
         ],
         [
           "p",

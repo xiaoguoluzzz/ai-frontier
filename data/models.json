@@ -1,12 +1,52 @@
 {
-  "updatedAt": "2026-12-21T02:46:09.613Z",
-  "builtAt": "2026-12-21T02:46:09.613Z",
+  "updatedAt": "2026-12-22T04:27:04.573Z",
+  "builtAt": "2026-12-22T04:27:04.573Z",
   "stale": false,
   "source": "Artificial Analysis",
   "sourceUrl": "https://artificialanalysis.ai/models",
   "items": [
     {
       "id": "1",
+      "slug": "claude-opus-5-6",
+      "name": "Claude Opus 5.6 (max)",
+      "company": "Anthropic",
+      "openWeights": false,
+      "contextLength": "1M",
+      "releaseDate": "2026-12",
+      "description": "Anthropic 闭源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 64.8。",
+      "features": [
+        "智能指数 64.8",
+        "支持深度推理模式",
+        "输入 $4 / 1M tokens，输出 $20",
+        "闭源商用"
+      ],
+      "modalities": [
+        "文本",
+        "图像"
+      ]
+    },
+    {
+      "id": "2",
+      "slug": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6 (max)",
+      "company": "Anthropic",
+      "openWeights": false,
+      "contextLength": "1M",
+      "releaseDate": "2026-12",
+      "description": "Anthropic 闭源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 59.1。",
+      "features": [
+        "智能指数 59.1",
+        "支持深度推理模式",
+        "输入 $2 / 1M tokens，输出 $10",
+        "闭源商用"
+      ],
+      "modalities": [
+        "文本",
+        "图像"
+      ]
+    },
+    {
+      "id": "3",
       "slug": "gemini-helium",
       "name": "Gemini Helium (xhigh)",
       "company": "Google",
@@ -28,7 +68,7 @@
       ]
     },
     {
-      "id": "2",
+      "id": "4",
       "slug": "muse-glimmer-1-5",
       "name": "Muse Glimmer 1.5 (xhigh)",
       "company": "Meta",
@@ -49,7 +89,7 @@
       ]
     },
     {
-      "id": "3",
+      "id": "5",
       "slug": "mistral-5-0-flash",
       "name": "Mistral 5 Flash (max)",
       "company": "Mistral",
@@ -70,7 +110,7 @@
       ]
     },
     {
-      "id": "4",
+      "id": "6",
       "slug": "deepseek-v4-1-flash",
       "name": "DeepSeek V4.1 Flash 1214 (max)",
       "company": "DeepSeek",
@@ -91,7 +131,7 @@
       ]
     },
     {
-      "id": "5",
+      "id": "7",
       "slug": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra (max)",
       "company": "OpenAI",
@@ -113,7 +153,7 @@
       ]
     },
     {
-      "id": "6",
+      "id": "8",
       "slug": "muse-ember-1-1",
       "name": "Muse Ember 1.1 (max)",
       "company": "Meta",
@@ -133,7 +173,7 @@
       ]
     },
     {
-      "id": "7",
+      "id": "9",
       "slug": "solar-mini-4-5",
       "name": "Solar Mini 4.5",
       "company": "Upstage",
@@ -153,7 +193,7 @@
       ]
     },
     {
-      "id": "8",
+      "id": "10",
       "slug": "qwen4-35b-a3b",
       "name": "Qwen4 35B A3B (xhigh)",
       "company": "Alibaba",
@@ -175,7 +215,7 @@
       ]
     },
     {
-      "id": "9",
+      "id": "11",
       "slug": "minimax-m4",
       "name": "MiniMax-M4 (max)",
       "company": "MiniMax",
@@ -196,7 +236,7 @@
       ]
     },
     {
-      "id": "10",
+      "id": "12",
       "slug": "glm-5-4",
       "name": "GLM-5.4 (max)",
       "company": "Z.ai",
@@ -217,7 +257,7 @@
       ]
     },
     {
-      "id": "11",
+      "id": "13",
       "slug": "amazon-ergo",
       "name": "Amazon Ergo",
       "company": "Amazon",
@@ -237,7 +277,7 @@
       ]
     },
     {
-      "id": "12",
+      "id": "14",
       "slug": "gemini-4-neon",
       "name": "Gemini 4 Neon (xhigh)",
       "company": "Google",
@@ -259,7 +299,7 @@
       ]
     },
     {
-      "id": "13",
+      "id": "15",
       "slug": "gpt-6-2-sol",
       "name": "GPT-6.2 Sol (max)",
       "company": "OpenAI",
@@ -279,7 +319,7 @@
       ]
     },
     {
-      "id": "14",
+      "id": "16",
       "slug": "qwen4-max",
       "name": "Qwen4 Max",
       "company": "Alibaba",
@@ -300,7 +340,7 @@
       ]
     },
     {
-      "id": "15",
+      "id": "17",
       "slug": "claude-fable-5-2",
       "name": "Claude Fable 5.2 (max)",
       "company": "Anthropic",
@@ -320,7 +360,7 @@
       ]
     },
     {
-      "id": "16",
+      "id": "18",
       "slug": "inkling-2-small",
       "name": "Inkling 2 Small",
       "company": "Thinking Machines",
@@ -341,7 +381,7 @@
       ]
     },
     {
-      "id": "17",
+      "id": "19",
       "slug": "tencent-hy4",
       "name": "Tencent Hy4",
       "company": "Tencent",
@@ -362,7 +402,7 @@
       ]
     },
     {
-      "id": "18",
+      "id": "20",
       "slug": "gemini-4-carbon",
       "name": "Gemini 4 Carbon (high)",
       "company": "Google",
@@ -384,7 +424,7 @@
       ]
     },
     {
-      "id": "19",
+      "id": "21",
       "slug": "gpt-6-1-terra",
       "name": "GPT-6.1 Terra (max)",
       "company": "OpenAI",
@@ -404,9 +444,9 @@
       ]
     },
     {
-      "id": "20",
+      "id": "22",
       "slug": "kimi-k3-1-pro",
-      "name": "Kimi K3.1 Pro",
+      "name": "Kimi K3.1 Pro (max)",
       "company": "Kimi",
       "openWeights": true,
       "contextLength": "1M",
@@ -425,7 +465,7 @@
       ]
     },
     {
-      "id": "21",
+      "id": "23",
       "slug": "reflection-beam",
       "name": "Beam 1.0",
       "company": "Reflection",
@@ -437,7 +477,7 @@
         "501B 总参数 / 23B 激活参数",
         "智能指数 15.4",
         "支持深度推理模式",
-        "输入 $0.4 / 1M tokens，输出 $1.2",
+        "输入 $0.35 / 1M tokens，输出 $1.1",
         "开源权重"
       ],
       "modalities": [
@@ -445,7 +485,7 @@
       ]
     },
     {
-      "id": "22",
+      "id": "24",
       "slug": "nemotron-3-5-super-vl",
       "name": "Nemotron 3.5 Super VL",
       "company": "NVIDIA",
@@ -466,7 +506,7 @@
       ]
     },
     {
-      "id": "23",
+      "id": "25",
       "slug": "muse-wonder-full",
       "name": "Muse Wonder Full (max)",
       "company": "Meta",
@@ -487,7 +527,7 @@
       ]
     },
     {
-      "id": "24",
+      "id": "26",
       "slug": "muse-wonder",
       "name": "Muse Wonder (max)",
       "company": "Meta",
@@ -509,7 +549,7 @@
       ]
     },
     {
-      "id": "25",
+      "id": "27",
       "slug": "claude-haiku-5-5",
       "name": "Claude Haiku 5.5 (max)",
       "company": "Anthropic",
@@ -521,46 +561,6 @@
         "智能指数 34.1",
         "支持深度推理模式",
         "输入 $0.1 / 1M tokens，输出 $0.5",
-        "闭源商用"
-      ],
-      "modalities": [
-        "文本",
-        "图像"
-      ]
-    },
-    {
-      "id": "26",
-      "slug": "claude-sonnet-5-5",
-      "name": "Claude Sonnet 5.5 (max)",
-      "company": "Anthropic",
-      "openWeights": false,
-      "contextLength": "1M",
-      "releaseDate": "2026-09",
-      "description": "Anthropic 闭源大模型，2026-09 发布，上下文 1M tokens，Artificial Analysis 智能指数 52.0。",
-      "features": [
-        "智能指数 52.0",
-        "支持深度推理模式",
-        "输入 $2 / 1M tokens，输出 $10",
-        "闭源商用"
-      ],
-      "modalities": [
-        "文本",
-        "图像"
-      ]
-    },
-    {
-      "id": "27",
-      "slug": "claude-opus-5-5",
-      "name": "Claude Opus 5.5 (max)",
-      "company": "Anthropic",
-      "openWeights": false,
-      "contextLength": "1M",
-      "releaseDate": "2026-09",
-      "description": "Anthropic 闭源大模型，2026-09 发布，上下文 1M tokens，Artificial Analysis 智能指数 55.1。",
-      "features": [
-        "智能指数 55.1",
-        "支持深度推理模式",
-        "输入 $4 / 1M tokens，输出 $20",
         "闭源商用"
       ],
       "modalities": [
