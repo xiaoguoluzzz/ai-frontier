@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T04:27:04.572Z",
-  "builtAt": "2026-12-22T04:27:04.572Z",
+  "updatedAt": "2026-12-23T03:42:54.251Z",
+  "builtAt": "2026-12-23T03:42:54.251Z",
   "stale": false,
   "boards": [
     {
@@ -10,7 +10,7 @@
       "source": "Artificial Analysis 智能指数",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "智能指数",
-      "updatedAt": "2026-12-22T04:27:04.572Z",
+      "updatedAt": "2026-12-23T03:42:54.251Z",
       "stale": false,
       "entries": [
         {
@@ -86,7 +86,7 @@
       "source": "Artificial Analysis 智能指数（近似）",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "智能指数",
-      "updatedAt": "2026-12-22T04:27:04.572Z",
+      "updatedAt": "2026-12-23T03:42:54.251Z",
       "stale": false,
       "entries": [
         {
@@ -239,7 +239,7 @@
       "source": "Artificial Analysis（HLE）",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "HLE",
-      "updatedAt": "2026-12-22T04:27:04.572Z",
+      "updatedAt": "2026-12-23T03:42:54.251Z",
       "stale": false,
       "entries": [
         {

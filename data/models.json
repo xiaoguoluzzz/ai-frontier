@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T04:27:04.573Z",
-  "builtAt": "2026-12-22T04:27:04.573Z",
+  "updatedAt": "2026-12-23T03:42:54.253Z",
+  "builtAt": "2026-12-23T03:42:54.253Z",
   "stale": false,
   "source": "Artificial Analysis",
   "sourceUrl": "https://artificialanalysis.ai/models",
@@ -80,6 +80,7 @@
         "30B 参数",
         "智能指数 31.0",
         "支持深度推理模式",
+        "输入 $0.3 / 1M tokens，输出 $1.2",
         "开源权重"
       ],
       "modalities": [
