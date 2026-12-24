@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T03:42:54.251Z",
-  "builtAt": "2026-12-23T03:42:54.251Z",
+  "updatedAt": "2026-12-24T03:46:09.240Z",
+  "builtAt": "2026-12-24T03:46:09.240Z",
   "stale": false,
   "boards": [
     {
@@ -10,23 +10,23 @@
       "source": "Artificial Analysis 智能指数",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "智能指数",
-      "updatedAt": "2026-12-23T03:42:54.251Z",
+      "updatedAt": "2026-12-24T03:46:09.240Z",
       "stale": false,
       "entries": [
         {
           "rank": 1,
           "model": "Claude Opus 5.6 (max)",
           "company": "Anthropic",
-          "score": 64.8220829086377,
-          "displayScore": "64.8",
+          "score": 65.2297308162856,
+          "displayScore": "65.2",
           "barPct": 100
         },
         {
           "rank": 2,
           "model": "Claude Fable 5.2 (max)",
           "company": "Anthropic",
-          "score": 61.6210085199667,
-          "displayScore": "61.6",
+          "score": 61.8857992847575,
+          "displayScore": "61.9",
           "barPct": 95
         },
         {
@@ -35,39 +35,39 @@
           "company": "OpenAI",
           "score": 61.4582919833131,
           "displayScore": "61.5",
-          "barPct": 95
+          "barPct": 94
         },
         {
           "rank": 4,
-          "model": "Claude Sonnet 5.6 (max)",
-          "company": "Anthropic",
-          "score": 59.1400012794192,
-          "displayScore": "59.1",
+          "model": "Gemini 4 Neon (xhigh)",
+          "company": "Google",
+          "score": 59.3904493611637,
+          "displayScore": "59.4",
           "barPct": 91
         },
         {
           "rank": 5,
-          "model": "Gemini 4 Neon (xhigh)",
-          "company": "Google",
-          "score": 59.1047350754494,
-          "displayScore": "59.1",
+          "model": "Claude Sonnet 5.6 (max)",
+          "company": "Anthropic",
+          "score": 59.3083817933741,
+          "displayScore": "59.3",
           "barPct": 91
         },
         {
           "rank": 6,
           "model": "Gemini 4 Carbon (high)",
           "company": "Google",
-          "score": 55.1224907887534,
-          "displayScore": "55.1",
+          "score": 55.3158529821156,
+          "displayScore": "55.3",
           "barPct": 85
         },
         {
           "rank": 7,
           "model": "Gemini Helium (xhigh)",
           "company": "Google",
-          "score": 54.7610961734445,
-          "displayScore": "54.8",
-          "barPct": 84
+          "score": 55.3116012239496,
+          "displayScore": "55.3",
+          "barPct": 85
         },
         {
           "rank": 8,
@@ -75,7 +75,7 @@
           "company": "OpenAI",
           "score": 53.8089402758824,
           "displayScore": "53.8",
-          "barPct": 83
+          "barPct": 82
         }
       ]
     },
@@ -86,23 +86,23 @@
       "source": "Artificial Analysis 智能指数（近似）",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "智能指数",
-      "updatedAt": "2026-12-23T03:42:54.251Z",
+      "updatedAt": "2026-12-24T03:46:09.240Z",
       "stale": false,
       "entries": [
         {
           "rank": 1,
           "model": "Claude Opus 5.6 (max)",
           "company": "Anthropic",
-          "score": 64.8220829086377,
-          "displayScore": "64.8",
+          "score": 65.2297308162856,
+          "displayScore": "65.2",
           "barPct": 100
         },
         {
           "rank": 2,
           "model": "Claude Fable 5.2 (max)",
           "company": "Anthropic",
-          "score": 61.6210085199667,
-          "displayScore": "61.6",
+          "score": 61.8857992847575,
+          "displayScore": "61.9",
           "barPct": 95
         },
         {
@@ -111,39 +111,39 @@
           "company": "OpenAI",
           "score": 61.4582919833131,
           "displayScore": "61.5",
-          "barPct": 95
+          "barPct": 94
         },
         {
           "rank": 4,
-          "model": "Claude Sonnet 5.6 (max)",
-          "company": "Anthropic",
-          "score": 59.1400012794192,
-          "displayScore": "59.1",
+          "model": "Gemini 4 Neon (xhigh)",
+          "company": "Google",
+          "score": 59.3904493611637,
+          "displayScore": "59.4",
           "barPct": 91
         },
         {
           "rank": 5,
-          "model": "Gemini 4 Neon (xhigh)",
-          "company": "Google",
-          "score": 59.1047350754494,
-          "displayScore": "59.1",
+          "model": "Claude Sonnet 5.6 (max)",
+          "company": "Anthropic",
+          "score": 59.3083817933741,
+          "displayScore": "59.3",
           "barPct": 91
         },
         {
           "rank": 6,
           "model": "Gemini 4 Carbon (high)",
           "company": "Google",
-          "score": 55.1224907887534,
-          "displayScore": "55.1",
+          "score": 55.3158529821156,
+          "displayScore": "55.3",
           "barPct": 85
         },
         {
           "rank": 7,
           "model": "Gemini Helium (xhigh)",
           "company": "Google",
-          "score": 54.7610961734445,
-          "displayScore": "54.8",
-          "barPct": 84
+          "score": 55.3116012239496,
+          "displayScore": "55.3",
+          "barPct": 85
         },
         {
           "rank": 8,
@@ -151,7 +151,7 @@
           "company": "OpenAI",
           "score": 53.8089402758824,
           "displayScore": "53.8",
-          "barPct": 83
+          "barPct": 82
         }
       ],
       "approx": true
@@ -239,7 +239,7 @@
       "source": "Artificial Analysis（HLE）",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "HLE",
-      "updatedAt": "2026-12-23T03:42:54.251Z",
+      "updatedAt": "2026-12-24T03:46:09.240Z",
       "stale": false,
       "entries": [
         {

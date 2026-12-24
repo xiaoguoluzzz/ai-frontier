@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T03:42:54.253Z",
-  "builtAt": "2026-12-23T03:42:54.253Z",
+  "updatedAt": "2026-12-24T03:46:09.241Z",
+  "builtAt": "2026-12-24T03:46:09.241Z",
   "stale": false,
   "source": "Artificial Analysis",
   "sourceUrl": "https://artificialanalysis.ai/models",
@@ -13,9 +13,9 @@
       "openWeights": false,
       "contextLength": "1M",
       "releaseDate": "2026-12",
-      "description": "Anthropic 闭源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 64.8。",
+      "description": "Anthropic 闭源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 65.2。",
       "features": [
-        "智能指数 64.8",
+        "智能指数 65.2",
         "支持深度推理模式",
         "输入 $4 / 1M tokens，输出 $20",
         "闭源商用"
@@ -33,9 +33,9 @@
       "openWeights": false,
       "contextLength": "1M",
       "releaseDate": "2026-12",
-      "description": "Anthropic 闭源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 59.1。",
+      "description": "Anthropic 闭源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 59.3。",
       "features": [
-        "智能指数 59.1",
+        "智能指数 59.3",
         "支持深度推理模式",
         "输入 $2 / 1M tokens，输出 $10",
         "闭源商用"
@@ -53,9 +53,9 @@
       "openWeights": false,
       "contextLength": "1M",
       "releaseDate": "2026-12",
-      "description": "Google 闭源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 54.8。",
+      "description": "Google 闭源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 55.3。",
       "features": [
-        "智能指数 54.8",
+        "智能指数 55.3",
         "支持深度推理模式",
         "输入 $1.5 / 1M tokens，输出 $7.5",
         "闭源商用"
@@ -118,10 +118,10 @@
       "openWeights": true,
       "contextLength": "1M",
       "releaseDate": "2026-12",
-      "description": "DeepSeek 开源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 37.7。",
+      "description": "DeepSeek 开源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 39.6。",
       "features": [
         "552B 总参数 / 16B 激活参数",
-        "智能指数 37.7",
+        "智能指数 39.6",
         "支持深度推理模式",
         "输入 $0.3 / 1M tokens，输出 $1.2",
         "开源权重"
@@ -161,9 +161,9 @@
       "openWeights": false,
       "contextLength": "1M",
       "releaseDate": "2026-12",
-      "description": "Meta 闭源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 37.1。",
+      "description": "Meta 闭源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 37.4。",
       "features": [
-        "智能指数 37.1",
+        "智能指数 37.4",
         "支持深度推理模式",
         "输入 $0.07 / 1M tokens，输出 $0.35",
         "闭源商用"
@@ -181,10 +181,10 @@
       "openWeights": false,
       "contextLength": "524K",
       "releaseDate": "2026-12",
-      "description": "Upstage 闭源大模型，2026-12 发布，上下文 524K tokens，Artificial Analysis 智能指数 22.7。",
+      "description": "Upstage 闭源大模型，2026-12 发布，上下文 524K tokens，Artificial Analysis 智能指数 22.8。",
       "features": [
         "34B 总参数 / 3B 激活参数",
-        "智能指数 22.7",
+        "智能指数 22.8",
         "支持深度推理模式",
         "输入 $0.1 / 1M tokens，输出 $0.4",
         "闭源商用"
@@ -201,10 +201,10 @@
       "openWeights": true,
       "contextLength": "984K",
       "releaseDate": "2026-12",
-      "description": "Alibaba 开源大模型，2026-12 发布，上下文 984K tokens，Artificial Analysis 智能指数 23.9。",
+      "description": "Alibaba 开源大模型，2026-12 发布，上下文 984K tokens，Artificial Analysis 智能指数 24.0。",
       "features": [
         "35B 总参数 / 3B 激活参数",
-        "智能指数 23.9",
+        "智能指数 24.0",
         "支持深度推理模式",
         "输入 $0.06 / 1M tokens，输出 $0.36",
         "开源权重"
@@ -223,10 +223,10 @@
       "openWeights": false,
       "contextLength": "1M",
       "releaseDate": "2026-12",
-      "description": "MiniMax 闭源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 42.7。",
+      "description": "MiniMax 闭源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 43.4。",
       "features": [
         "2740B 总参数 / 66B 激活参数",
-        "智能指数 42.7",
+        "智能指数 43.4",
         "支持深度推理模式",
         "输入 $0.8 / 1M tokens，输出 $3.1",
         "闭源商用"
@@ -241,15 +241,16 @@
       "slug": "glm-5-4",
       "name": "GLM-5.4 (max)",
       "company": "Z.ai",
-      "openWeights": false,
+      "openWeights": true,
       "contextLength": "1M",
       "releaseDate": "2026-12",
-      "description": "Z.ai 闭源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 37.2。",
+      "description": "Z.ai 开源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 37.2。",
       "features": [
+        "754B 总参数 / 40B 激活参数",
         "智能指数 37.2",
         "支持深度推理模式",
         "输入 $1.4 / 1M tokens，输出 $4.4",
-        "闭源商用"
+        "开源权重"
       ],
       "modalities": [
         "文本",
@@ -265,10 +266,10 @@
       "openWeights": true,
       "contextLength": "1M",
       "releaseDate": "2026-12",
-      "description": "Amazon 开源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 34.8。",
+      "description": "Amazon 开源大模型，2026-12 发布，上下文 1M tokens，Artificial Analysis 智能指数 35.1。",
       "features": [
         "1100B 总参数 / 55B 激活参数",
-        "智能指数 34.8",
+        "智能指数 35.1",
         "支持深度推理模式",
         "输入 $1 / 1M tokens，输出 $3",
         "开源权重"
@@ -285,9 +286,9 @@
       "openWeights": false,
       "contextLength": "1M",
       "releaseDate": "2026-11",
-      "description": "Google 闭源大模型，2026-11 发布，上下文 1M tokens，Artificial Analysis 智能指数 59.1。",
+      "description": "Google 闭源大模型，2026-11 发布，上下文 1M tokens，Artificial Analysis 智能指数 59.4。",
       "features": [
-        "智能指数 59.1",
+        "智能指数 59.4",
         "支持深度推理模式",
         "输入 $3 / 1M tokens，输出 $15",
         "闭源商用"
@@ -327,9 +328,9 @@
       "openWeights": false,
       "contextLength": "984K",
       "releaseDate": "2026-11",
-      "description": "Alibaba 闭源大模型，2026-11 发布，上下文 984K tokens，Artificial Analysis 智能指数 39.2。",
+      "description": "Alibaba 闭源大模型，2026-11 发布，上下文 984K tokens，Artificial Analysis 智能指数 39.4。",
       "features": [
-        "智能指数 39.2",
+        "智能指数 39.4",
         "支持深度推理模式",
         "输入 $1.5 / 1M tokens，输出 $4.5",
         "闭源商用"
@@ -348,9 +349,9 @@
       "openWeights": false,
       "contextLength": "1M",
       "releaseDate": "2026-11",
-      "description": "Anthropic 闭源大模型，2026-11 发布，上下文 1M tokens，Artificial Analysis 智能指数 61.6。",
+      "description": "Anthropic 闭源大模型，2026-11 发布，上下文 1M tokens，Artificial Analysis 智能指数 61.9。",
       "features": [
-        "智能指数 61.6",
+        "智能指数 61.9",
         "支持深度推理模式",
         "输入 $8 / 1M tokens，输出 $40",
         "闭源商用"
@@ -368,10 +369,10 @@
       "openWeights": true,
       "contextLength": "1M",
       "releaseDate": "2026-11",
-      "description": "Thinking Machines 开源大模型，2026-11 发布，上下文 1M tokens，Artificial Analysis 智能指数 27.8。",
+      "description": "Thinking Machines 开源大模型，2026-11 发布，上下文 1M tokens，Artificial Analysis 智能指数 27.9。",
       "features": [
         "594B 总参数 / 17B 激活参数",
-        "智能指数 27.8",
+        "智能指数 27.9",
         "支持深度推理模式",
         "输入 $0.3 / 1M tokens，输出 $1",
         "开源权重"
@@ -410,9 +411,9 @@
       "openWeights": false,
       "contextLength": "1M",
       "releaseDate": "2026-10",
-      "description": "Google 闭源大模型，2026-10 发布，上下文 1M tokens，Artificial Analysis 智能指数 55.1。",
+      "description": "Google 闭源大模型，2026-10 发布，上下文 1M tokens，Artificial Analysis 智能指数 55.3。",
       "features": [
-        "智能指数 55.1",
+        "智能指数 55.3",
         "支持深度推理模式",
         "输入 $4 / 1M tokens，输出 $20",
         "闭源商用"
@@ -432,9 +433,9 @@
       "openWeights": false,
       "contextLength": "1M",
       "releaseDate": "2026-10",
-      "description": "OpenAI 闭源大模型，2026-10 发布，上下文 1M tokens，Artificial Analysis 智能指数 47.0。",
+      "description": "OpenAI 闭源大模型，2026-10 发布，上下文 1M tokens，Artificial Analysis 智能指数 47.1。",
       "features": [
-        "智能指数 47.0",
+        "智能指数 47.1",
         "支持深度推理模式",
         "输入 $1 / 1M tokens，输出 $5",
         "闭源商用"
@@ -452,10 +453,10 @@
       "openWeights": true,
       "contextLength": "1M",
       "releaseDate": "2026-10",
-      "description": "Kimi 开源大模型，2026-10 发布，上下文 1M tokens，Artificial Analysis 智能指数 43.1。",
+      "description": "Kimi 开源大模型，2026-10 发布，上下文 1M tokens，Artificial Analysis 智能指数 43.2。",
       "features": [
         "2800B 总参数 / 104B 激活参数",
-        "智能指数 43.1",
+        "智能指数 43.2",
         "支持深度推理模式",
         "输入 $2 / 1M tokens，输出 $10",
         "开源权重"
@@ -535,9 +536,9 @@
       "openWeights": false,
       "contextLength": "1M",
       "releaseDate": "2026-10",
-      "description": "Meta 闭源大模型，2026-10 发布，上下文 1M tokens，Artificial Analysis 智能指数 39.9。",
+      "description": "Meta 闭源大模型，2026-10 发布，上下文 1M tokens，Artificial Analysis 智能指数 40.3。",
       "features": [
-        "智能指数 39.9",
+        "智能指数 40.3",
         "支持深度推理模式",
         "输入 $4 / 1M tokens，输出 $20",
         "闭源商用"
@@ -557,9 +558,9 @@
       "openWeights": false,
       "contextLength": "1M",
       "releaseDate": "2026-10",
-      "description": "Anthropic 闭源大模型，2026-10 发布，上下文 1M tokens，Artificial Analysis 智能指数 34.1。",
+      "description": "Anthropic 闭源大模型，2026-10 发布，上下文 1M tokens，Artificial Analysis 智能指数 34.2。",
       "features": [
-        "智能指数 34.1",
+        "智能指数 34.2",
         "支持深度推理模式",
         "输入 $0.1 / 1M tokens，输出 $0.5",
         "闭源商用"
@@ -597,9 +598,9 @@
       "openWeights": false,
       "contextLength": "500K",
       "releaseDate": "2026-09",
-      "description": "SpaceXAI 闭源大模型，2026-09 发布，上下文 500K tokens，Artificial Analysis 智能指数 34.0。",
+      "description": "SpaceXAI 闭源大模型，2026-09 发布，上下文 500K tokens，Artificial Analysis 智能指数 34.4。",
       "features": [
-        "智能指数 34.0",
+        "智能指数 34.4",
         "支持深度推理模式",
         "输入 $2 / 1M tokens，输出 $6",
         "闭源商用"
