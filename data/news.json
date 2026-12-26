@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T03:29:14.220Z",
-  "builtAt": "2026-12-25T03:29:14.220Z",
+  "updatedAt": "2026-12-26T03:28:32.429Z",
+  "builtAt": "2026-12-26T03:28:32.429Z",
   "stale": false,
   "sources": [
     "TechCrunch AI",
@@ -57,7 +57,49 @@
     },
     {
       "id": "4",
-      "slug": "in-defense-of-openai-8217-s-anti-capitalist-poet-a-4",
+      "slug": "2026-was-the-year-ai-pace-quitting-became-a-thing-4",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "category": "industry",
+      "publishedAt": "2026-12-25",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "5",
+      "slug": "jensen-huang-and-the-dark-side-of-the-founder-myth-5",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to co",
+      "category": "industry",
+      "publishedAt": "2026-12-25",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to co"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "6",
+      "slug": "in-defense-of-openai-8217-s-anti-capitalist-poet-a-6",
       "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
       "category": "industry",
@@ -77,8 +119,8 @@
       ]
     },
     {
-      "id": "5",
-      "slug": "why-tech-made-us-feel-insane-this-year-5",
+      "id": "7",
+      "slug": "why-tech-made-us-feel-insane-this-year-7",
       "title": "Why tech made us feel insane this year",
       "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
       "category": "industry",
@@ -98,8 +140,8 @@
       ]
     },
     {
-      "id": "6",
-      "slug": "rabbit-r1-gets-a-rebirth-with-os3-software-overhau-6",
+      "id": "8",
+      "slug": "rabbit-r1-gets-a-rebirth-with-os3-software-overhau-8",
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having ",
       "category": "industry",
@@ -119,8 +161,8 @@
       ]
     },
     {
-      "id": "7",
-      "slug": "meta-employees-knew-ai-answers-might-drive-traffic-7",
+      "id": "9",
+      "slug": "meta-employees-knew-ai-answers-might-drive-traffic-9",
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting f",
       "category": "industry",
@@ -140,8 +182,8 @@
       ]
     },
     {
-      "id": "8",
-      "slug": "the-night-sky-is-not-your-server-farm-8",
+      "id": "10",
+      "slug": "the-night-sky-is-not-your-server-farm-10",
       "title": "The night sky is not your server farm",
       "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in o",
       "category": "industry",
@@ -161,8 +203,8 @@
       ]
     },
     {
-      "id": "9",
-      "slug": "openai-resumes-testing-model-that-wrote-poetry-and-9",
+      "id": "11",
+      "slug": "openai-resumes-testing-model-that-wrote-poetry-and-11",
       "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
       "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing",
       "category": "industry",
@@ -182,8 +224,8 @@
       ]
     },
     {
-      "id": "10",
-      "slug": "mit-at-cop31-progress-beyond-the-negotiating-table-10",
+      "id": "12",
+      "slug": "mit-at-cop31-progress-beyond-the-negotiating-table-12",
       "title": "MIT at COP31: Progress beyond the negotiating table",
       "summary": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
       "category": "breakthrough",
@@ -203,8 +245,8 @@
       ]
     },
     {
-      "id": "11",
-      "slug": "sam-altman-proposes-a-new-federal-agency-says-ai-s-11",
+      "id": "13",
+      "slug": "sam-altman-proposes-a-new-federal-agency-says-ai-s-13",
       "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
       "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
       "category": "industry",
@@ -220,48 +262,6 @@
         [
           "p",
           "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "12",
-      "slug": "inside-anthropic-ai-agents-run-the-show-and-humans-12",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "category": "industry",
-      "publishedAt": "2026-12-23",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "13",
-      "slug": "anthropic-s-ai-models-could-get-better-at-evading--13",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, whic",
-      "category": "industry",
-      "publishedAt": "2026-12-23",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, whic"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
