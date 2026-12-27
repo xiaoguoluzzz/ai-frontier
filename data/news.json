@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T03:28:32.429Z",
-  "builtAt": "2026-12-26T03:28:32.429Z",
+  "updatedAt": "2026-12-27T02:56:08.616Z",
+  "builtAt": "2026-12-27T02:56:08.616Z",
   "stale": false,
   "sources": [
     "TechCrunch AI",
@@ -34,20 +34,18 @@
     },
     {
       "id": "3",
-      "slug": "popular-to-do-app-things-now-works-with-chatgpt-an-3",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "GPT-5.5 相关动态：Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "category": "model-release",
-      "publishedAt": "2026-12-24",
+      "slug": "north-korean-crypto-hacks-are-reportedly-powered-b-3",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "category": "industry",
+      "publishedAt": "2026-12-26",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "relatedModels": [
-        "gpt-5-5"
-      ],
+      "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "relatedModels": [],
       "content": [
         [
           "p",
-          "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+          "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
         ],
         [
           "p",
@@ -57,7 +55,28 @@
     },
     {
       "id": "4",
-      "slug": "2026-was-the-year-ai-pace-quitting-became-a-thing-4",
+      "slug": "study-finds-ai-chatbots-abandon-safe-medical-advic-4",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "category": "industry",
+      "publishedAt": "2026-12-26",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "5",
+      "slug": "2026-was-the-year-ai-pace-quitting-became-a-thing-5",
       "title": "2026 was the year AI pace-quitting became a thing",
       "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
       "category": "industry",
@@ -77,8 +96,8 @@
       ]
     },
     {
-      "id": "5",
-      "slug": "jensen-huang-and-the-dark-side-of-the-founder-myth-5",
+      "id": "6",
+      "slug": "jensen-huang-and-the-dark-side-of-the-founder-myth-6",
       "title": "Jensen Huang and the dark side of the founder myth",
       "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to co",
       "category": "industry",
@@ -98,8 +117,8 @@
       ]
     },
     {
-      "id": "6",
-      "slug": "in-defense-of-openai-8217-s-anti-capitalist-poet-a-6",
+      "id": "7",
+      "slug": "in-defense-of-openai-8217-s-anti-capitalist-poet-a-7",
       "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
       "category": "industry",
@@ -119,8 +138,8 @@
       ]
     },
     {
-      "id": "7",
-      "slug": "why-tech-made-us-feel-insane-this-year-7",
+      "id": "8",
+      "slug": "why-tech-made-us-feel-insane-this-year-8",
       "title": "Why tech made us feel insane this year",
       "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
       "category": "industry",
@@ -140,8 +159,8 @@
       ]
     },
     {
-      "id": "8",
-      "slug": "rabbit-r1-gets-a-rebirth-with-os3-software-overhau-8",
+      "id": "9",
+      "slug": "rabbit-r1-gets-a-rebirth-with-os3-software-overhau-9",
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having ",
       "category": "industry",
@@ -161,8 +180,8 @@
       ]
     },
     {
-      "id": "9",
-      "slug": "meta-employees-knew-ai-answers-might-drive-traffic-9",
+      "id": "10",
+      "slug": "meta-employees-knew-ai-answers-might-drive-traffic-10",
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting f",
       "category": "industry",
@@ -182,8 +201,8 @@
       ]
     },
     {
-      "id": "10",
-      "slug": "the-night-sky-is-not-your-server-farm-10",
+      "id": "11",
+      "slug": "the-night-sky-is-not-your-server-farm-11",
       "title": "The night sky is not your server farm",
       "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in o",
       "category": "industry",
@@ -203,8 +222,8 @@
       ]
     },
     {
-      "id": "11",
-      "slug": "openai-resumes-testing-model-that-wrote-poetry-and-11",
+      "id": "12",
+      "slug": "openai-resumes-testing-model-that-wrote-poetry-and-12",
       "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
       "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing",
       "category": "industry",
@@ -224,8 +243,8 @@
       ]
     },
     {
-      "id": "12",
-      "slug": "mit-at-cop31-progress-beyond-the-negotiating-table-12",
+      "id": "13",
+      "slug": "mit-at-cop31-progress-beyond-the-negotiating-table-13",
       "title": "MIT at COP31: Progress beyond the negotiating table",
       "summary": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
       "category": "breakthrough",
@@ -241,27 +260,6 @@
         [
           "p",
           "来源：MIT News AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "13",
-      "slug": "sam-altman-proposes-a-new-federal-agency-says-ai-s-13",
-      "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "category": "industry",
-      "publishedAt": "2026-12-23",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
