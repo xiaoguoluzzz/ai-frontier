@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T02:56:08.616Z",
-  "builtAt": "2026-12-27T02:56:08.616Z",
+  "updatedAt": "2026-12-28T03:29:19.712Z",
+  "builtAt": "2026-12-28T03:29:19.712Z",
   "stale": false,
   "sources": [
     "TechCrunch AI",
@@ -34,7 +34,72 @@
     },
     {
       "id": "3",
-      "slug": "north-korean-crypto-hacks-are-reportedly-powered-b-3",
+      "slug": "google-says-it-s-adding-guardrails-to-prevent-gemi-3",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "Gemini 3 相关动态：It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "category": "model-release",
+      "publishedAt": "2026-12-27",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "relatedModels": [
+        "gemini-3"
+      ],
+      "content": [
+        [
+          "p",
+          "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "4",
+      "slug": "trump-warns-republicans-that-chip-export-bill-woul-4",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "category": "industry",
+      "publishedAt": "2026-12-27",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "5",
+      "slug": "asia-pacific-ends-2026-on-high-cyber-alert-5",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "category": "industry",
+      "publishedAt": "2026-12-27",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "6",
+      "slug": "north-korean-crypto-hacks-are-reportedly-powered-b-6",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "category": "industry",
@@ -54,8 +119,8 @@
       ]
     },
     {
-      "id": "4",
-      "slug": "study-finds-ai-chatbots-abandon-safe-medical-advic-4",
+      "id": "7",
+      "slug": "study-finds-ai-chatbots-abandon-safe-medical-advic-7",
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
       "category": "industry",
@@ -75,29 +140,8 @@
       ]
     },
     {
-      "id": "5",
-      "slug": "2026-was-the-year-ai-pace-quitting-became-a-thing-5",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "category": "industry",
-      "publishedAt": "2026-12-25",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "6",
-      "slug": "jensen-huang-and-the-dark-side-of-the-founder-myth-6",
+      "id": "8",
+      "slug": "jensen-huang-and-the-dark-side-of-the-founder-myth-8",
       "title": "Jensen Huang and the dark side of the founder myth",
       "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to co",
       "category": "industry",
@@ -113,48 +157,6 @@
         [
           "p",
           "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "7",
-      "slug": "in-defense-of-openai-8217-s-anti-capitalist-poet-a-7",
-      "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "category": "industry",
-      "publishedAt": "2026-12-24",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "8",
-      "slug": "why-tech-made-us-feel-insane-this-year-8",
-      "title": "Why tech made us feel insane this year",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "category": "industry",
-      "publishedAt": "2026-12-24",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
         ]
       ]
     },
