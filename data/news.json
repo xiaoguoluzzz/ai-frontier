@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T05:00:36.368Z",
-  "builtAt": "2026-12-29T05:00:36.368Z",
+  "updatedAt": "2026-12-30T03:49:33.474Z",
+  "builtAt": "2026-12-30T03:49:33.474Z",
   "stale": false,
   "sources": [
     "TechCrunch AI",
@@ -34,20 +34,18 @@
     },
     {
       "id": "3",
-      "slug": "google-says-it-s-adding-guardrails-to-prevent-gemi-3",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "Gemini 3 相关动态：It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "category": "model-release",
-      "publishedAt": "2026-12-27",
+      "slug": "meta-has-been-selling-a-sunny-story-about-ai-but-i-3",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "category": "industry",
+      "publishedAt": "2026-12-30",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "relatedModels": [
-        "gemini-3"
-      ],
+      "sourceUrl": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "relatedModels": [],
       "content": [
         [
           "p",
-          "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+          "If you think anything is private anymore, ask Alexandr Wang how his day is going."
         ],
         [
           "p",
@@ -57,18 +55,18 @@
     },
     {
       "id": "4",
-      "slug": "ai-8217-s-gift-to-workers-in-2027-could-be-more-se-4",
-      "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "slug": "we-dug-we-pestered-we-published-our-favorite-scoop-4",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
       "category": "industry",
-      "publishedAt": "2026-12-28",
+      "publishedAt": "2026-12-29",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+          "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
         ],
         [
           "p",
@@ -78,18 +76,18 @@
     },
     {
       "id": "5",
-      "slug": "can-a-word-guessing-game-keep-ai-under-control-5",
-      "title": "Can a word-guessing game keep AI under control?",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "slug": "xpeng-ceo-says-humanoid-robots-could-become-more-p-5",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "category": "industry",
-      "publishedAt": "2026-12-28",
+      "publishedAt": "2026-12-29",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+          "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
         ],
         [
           "p",
@@ -99,18 +97,18 @@
     },
     {
       "id": "6",
-      "slug": "when-openai-ships-your-roadmap-5-lessons-for-ai-fo-6",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "slug": "nvidia-8217-s-biggest-startup-bets-since-2023-from-6",
+      "title": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
       "category": "industry",
-      "publishedAt": "2026-12-28",
+      "publishedAt": "2026-12-29",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "relatedModels": [],
       "content": [
         [
           "p",
-          "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+          "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
         ],
         [
           "p",
@@ -120,7 +118,175 @@
     },
     {
       "id": "7",
-      "slug": "6-ways-to-stick-to-your-2027-resolutions-with-sear-7",
+      "slug": "ai-will-get-cheaper-to-use-and-pricier-to-build-in-7",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "category": "industry",
+      "publishedAt": "2026-12-29",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "8",
+      "slug": "60-of-our-biggest-announcements-in-2026-8",
+      "title": "60 of our biggest announcements in 2026",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp\">A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pi",
+      "category": "breakthrough",
+      "publishedAt": "2026-12-29",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp\">A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pi"
+        ],
+        [
+          "p",
+          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "9",
+      "slug": "the-latest-ai-news-we-announced-in-december-2026-9",
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from December 2026",
+      "category": "breakthrough",
+      "publishedAt": "2026-12-29",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from December 2026"
+        ],
+        [
+          "p",
+          "来源：Google AI Blog。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "slug": "meta-s-ai-chief-called-humans-stupid-and-predicted-10",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times",
+      "category": "industry",
+      "publishedAt": "2026-12-29",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "slug": "playstation-has-been-training-ai-on-your-personal--11",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation",
+      "category": "industry",
+      "publishedAt": "2026-12-29",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "slug": "claude-s-office-suite-is-a-logical-step-toward-wor-12",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery ",
+      "category": "model-release",
+      "publishedAt": "2026-12-29",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery "
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "slug": "a-guide-to-congress-big-plans-for-big-tech-13",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordabilit",
+      "category": "industry",
+      "publishedAt": "2026-12-29",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordabilit"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "slug": "anthropic-removes-claude-feature-that-silently-sca-14",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finc",
+      "category": "model-release",
+      "publishedAt": "2026-12-29",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finc"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "slug": "6-ways-to-stick-to-your-2027-resolutions-with-sear-15",
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp\">See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
       "category": "breakthrough",
@@ -140,134 +306,8 @@
       ]
     },
     {
-      "id": "8",
-      "slug": "trump-refuses-to-sign-tougher-ai-export-control-bi-8",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legisla",
-      "category": "industry",
-      "publishedAt": "2026-12-28",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legisla"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "9",
-      "slug": "i-m-ready-to-hand-my-inbox-over-to-ai-9",
-      "title": "I’m ready to hand my inbox over to AI",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely wort",
-      "category": "industry",
-      "publishedAt": "2026-12-28",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely wort"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "10",
-      "slug": "the-year-ai-broke-our-faith-in-the-written-world-10",
-      "title": "The year AI broke our faith in the written world",
-      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of u",
-      "category": "industry",
-      "publishedAt": "2026-12-28",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of u"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "11",
-      "slug": "the-ai-race-to-where-11",
-      "title": "The AI race to where?",
-      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and",
-      "category": "industry",
-      "publishedAt": "2026-12-28",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "12",
-      "slug": "trump-warns-republicans-that-chip-export-bill-woul-12",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "category": "industry",
-      "publishedAt": "2026-12-27",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "13",
-      "slug": "jensen-huang-and-the-dark-side-of-the-founder-myth-13",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to co",
-      "category": "industry",
-      "publishedAt": "2026-12-25",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to co"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "14",
-      "slug": "mit-at-cop31-progress-beyond-the-negotiating-table-14",
+      "id": "16",
+      "slug": "mit-at-cop31-progress-beyond-the-negotiating-table-16",
       "title": "MIT at COP31: Progress beyond the negotiating table",
       "summary": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
       "category": "breakthrough",
@@ -279,48 +319,6 @@
         [
           "p",
           "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress."
-        ],
-        [
-          "p",
-          "来源：MIT News AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "15",
-      "slug": "samuel-madden-named-head-of-the-department-of-elec-15",
-      "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
-      "summary": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
-      "category": "breakthrough",
-      "publishedAt": "2026-12-23",
-      "source": "MIT News AI",
-      "sourceUrl": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role."
-        ],
-        [
-          "p",
-          "来源：MIT News AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "16",
-      "slug": "mit-community-members-elected-to-the-national-acad-16",
-      "title": "MIT community members elected to the National Academy of Inventors for 2026",
-      "summary": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
-      "category": "breakthrough",
-      "publishedAt": "2026-12-22",
-      "source": "MIT News AI",
-      "sourceUrl": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions."
         ],
         [
           "p",
