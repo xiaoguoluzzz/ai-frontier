@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T03:56:24.309Z",
-  "builtAt": "2026-12-31T03:56:24.309Z",
+  "updatedAt": "2027-01-01T04:09:44.157Z",
+  "builtAt": "2027-01-01T04:09:44.157Z",
   "stale": false,
   "boards": [
     {
@@ -10,7 +10,7 @@
       "source": "Artificial Analysis 智能指数",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "智能指数",
-      "updatedAt": "2026-12-31T03:56:24.309Z",
+      "updatedAt": "2027-01-01T04:09:44.157Z",
       "stale": false,
       "entries": [
         {
@@ -39,6 +39,14 @@
         },
         {
           "rank": 4,
+          "model": "Grok 5 (max)",
+          "company": "SpaceX",
+          "score": 59.6375163284732,
+          "displayScore": "59.6",
+          "barPct": 91
+        },
+        {
+          "rank": 5,
           "model": "Gemini 4 Neon (xhigh)",
           "company": "Google",
           "score": 59.3904493611637,
@@ -46,7 +54,7 @@
           "barPct": 91
         },
         {
-          "rank": 5,
+          "rank": 6,
           "model": "Claude Sonnet 5.6 (max)",
           "company": "Anthropic",
           "score": 59.3083817933741,
@@ -54,7 +62,7 @@
           "barPct": 91
         },
         {
-          "rank": 6,
+          "rank": 7,
           "model": "Gemini 4 Carbon (high)",
           "company": "Google",
           "score": 55.3158529821156,
@@ -62,20 +70,12 @@
           "barPct": 85
         },
         {
-          "rank": 7,
+          "rank": 8,
           "model": "Gemini Helium (xhigh)",
           "company": "Google",
           "score": 55.3116012239496,
           "displayScore": "55.3",
           "barPct": 85
-        },
-        {
-          "rank": 8,
-          "model": "GPT-6.2 Sol (max)",
-          "company": "OpenAI",
-          "score": 53.8089402758824,
-          "displayScore": "53.8",
-          "barPct": 82
         }
       ]
     },
@@ -86,7 +86,7 @@
       "source": "Artificial Analysis 智能指数（近似）",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "智能指数",
-      "updatedAt": "2026-12-31T03:56:24.309Z",
+      "updatedAt": "2027-01-01T04:09:44.157Z",
       "stale": false,
       "entries": [
         {
@@ -115,6 +115,14 @@
         },
         {
           "rank": 4,
+          "model": "Grok 5 (max)",
+          "company": "SpaceX",
+          "score": 59.6375163284732,
+          "displayScore": "59.6",
+          "barPct": 91
+        },
+        {
+          "rank": 5,
           "model": "Gemini 4 Neon (xhigh)",
           "company": "Google",
           "score": 59.3904493611637,
@@ -122,7 +130,7 @@
           "barPct": 91
         },
         {
-          "rank": 5,
+          "rank": 6,
           "model": "Claude Sonnet 5.6 (max)",
           "company": "Anthropic",
           "score": 59.3083817933741,
@@ -130,7 +138,7 @@
           "barPct": 91
         },
         {
-          "rank": 6,
+          "rank": 7,
           "model": "Gemini 4 Carbon (high)",
           "company": "Google",
           "score": 55.3158529821156,
@@ -138,20 +146,12 @@
           "barPct": 85
         },
         {
-          "rank": 7,
+          "rank": 8,
           "model": "Gemini Helium (xhigh)",
           "company": "Google",
           "score": 55.3116012239496,
           "displayScore": "55.3",
           "barPct": 85
-        },
-        {
-          "rank": 8,
-          "model": "GPT-6.2 Sol (max)",
-          "company": "OpenAI",
-          "score": 53.8089402758824,
-          "displayScore": "53.8",
-          "barPct": 82
         }
       ],
       "approx": true
@@ -239,7 +239,7 @@
       "source": "Artificial Analysis（HLE）",
       "sourceUrl": "https://artificialanalysis.ai/models",
       "scoreLabel": "HLE",
-      "updatedAt": "2026-12-31T03:56:24.309Z",
+      "updatedAt": "2027-01-01T04:09:44.157Z",
       "stale": false,
       "entries": [
         {
@@ -300,11 +300,11 @@
         },
         {
           "rank": 8,
-          "model": "Grok 4.7 (xhigh)",
-          "company": "SpaceXAI",
-          "score": 0.431417979610751,
-          "displayScore": "43.1%",
-          "barPct": 58
+          "model": "GPT-6 Luna (max)",
+          "company": "OpenAI",
+          "score": 0.385078776645042,
+          "displayScore": "38.5%",
+          "barPct": 52
         }
       ]
     }
