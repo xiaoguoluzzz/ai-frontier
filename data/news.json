@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T04:09:44.014Z",
-  "builtAt": "2027-01-01T04:09:44.014Z",
+  "updatedAt": "2027-01-02T03:45:45.984Z",
+  "builtAt": "2027-01-02T03:45:45.984Z",
   "stale": false,
   "sources": [
     "TechCrunch AI",
@@ -57,7 +57,91 @@
     },
     {
       "id": "4",
-      "slug": "ai-is-coming-up-with-math-that-even-experts-find-s-4",
+      "slug": "how-to-regain-control-of-your-feed-if-you-re-stick-4",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "category": "industry",
+      "publishedAt": "2027-01-01",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again."
+        ],
+        [
+          "p",
+          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "5",
+      "slug": "plaud-says-a-hacker-may-have-accessed-your-private-5",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually a",
+      "category": "industry",
+      "publishedAt": "2027-01-01",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually a"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "6",
+      "slug": "anthropic-says-it-unintentionally-sent-chat-and-lo-6",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we",
+      "category": "industry",
+      "publishedAt": "2027-01-01",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "7",
+      "slug": "meet-the-new-tech-laws-of-2027-7",
+      "title": "Meet the new tech laws of 2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds f",
+      "category": "industry",
+      "publishedAt": "2027-01-01",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "relatedModels": [],
+      "content": [
+        [
+          "p",
+          "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds f"
+        ],
+        [
+          "p",
+          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
+        ]
+      ]
+    },
+    {
+      "id": "8",
+      "slug": "ai-is-coming-up-with-math-that-even-experts-find-s-8",
       "title": "AI is coming up with math that even experts find strange",
       "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
       "category": "breakthrough",
@@ -77,8 +161,8 @@
       ]
     },
     {
-      "id": "5",
-      "slug": "the-ai-graveyard-a-running-list-of-projects-and-st-5",
+      "id": "9",
+      "slug": "the-ai-graveyard-a-running-list-of-projects-and-st-9",
       "title": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
       "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
       "category": "industry",
@@ -98,8 +182,8 @@
       ]
     },
     {
-      "id": "6",
-      "slug": "2026-s-biggest-power-play-6",
+      "id": "10",
+      "slug": "2026-s-biggest-power-play-10",
       "title": "2026’s biggest power play",
       "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet",
       "category": "industry",
@@ -119,8 +203,8 @@
       ]
     },
     {
-      "id": "7",
-      "slug": "ai-powered-approach-could-unlock-more-powerful-mag-7",
+      "id": "11",
+      "slug": "ai-powered-approach-could-unlock-more-powerful-mag-11",
       "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
       "summary": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
       "category": "breakthrough",
@@ -140,8 +224,8 @@
       ]
     },
     {
-      "id": "8",
-      "slug": "how-to-get-the-ai-pop-ups-in-your-google-docs-to-g-8",
+      "id": "12",
+      "slug": "how-to-get-the-ai-pop-ups-in-your-google-docs-to-g-12",
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
       "category": "industry",
@@ -161,8 +245,8 @@
       ]
     },
     {
-      "id": "9",
-      "slug": "meta-has-been-selling-a-sunny-story-about-ai-but-i-9",
+      "id": "13",
+      "slug": "meta-has-been-selling-a-sunny-story-about-ai-but-i-13",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
       "category": "industry",
@@ -174,90 +258,6 @@
         [
           "p",
           "If you think anything is private anymore, ask Alexandr Wang how his day is going."
-        ],
-        [
-          "p",
-          "来源：TechCrunch AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "10",
-      "slug": "nvidia-funded-an-explosion-of-ai-companies-now-it--10",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested",
-      "category": "industry",
-      "publishedAt": "2026-12-30",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "11",
-      "slug": "the-year-ai-hacked-it-all-11",
-      "title": "The year AI hacked it all",
-      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecu",
-      "category": "industry",
-      "publishedAt": "2026-12-30",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecu"
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "12",
-      "slug": "google-pulls-yet-another-pixel-ai-feature-that-it--12",
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from ",
-      "category": "model-release",
-      "publishedAt": "2026-12-30",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from "
-        ],
-        [
-          "p",
-          "来源：The Verge AI。点击「查看原文」阅读完整报道。"
-        ]
-      ]
-    },
-    {
-      "id": "13",
-      "slug": "we-dug-we-pestered-we-published-our-favorite-scoop-13",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "category": "industry",
-      "publishedAt": "2026-12-29",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "relatedModels": [],
-      "content": [
-        [
-          "p",
-          "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
         ],
         [
           "p",
